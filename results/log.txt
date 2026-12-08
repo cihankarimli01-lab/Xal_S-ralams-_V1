@@ -1,0 +1,946 @@
+[diaq] oyun sayi: ilk=192, tabdan sonra=192, surusdurmeden sonra=192
+09.12.2026: 192 oyun tapildi
+58 liqa
+[1/58] EUROPE Champions League - League phase ... [cedvel:36 komanda, fixtures:45, tarixli:32, url:/football/europe/champions-league/] 2 uygun
+[2/58] SPAIN LaLiga ... [cedvel:20 komanda, fixtures:118, tarixli:36, url:/football/spain/laliga/] 0 uygun
+[3/58] ASIA AFC Champions League 2 ... [cedvel:32 komanda, fixtures:6, tarixli:6, url:/football/asia/afc-champions-league-2/] 0 uygun
+[4/58] ASIA ASEAN Club Championship ... [cedvel:14 komanda, fixtures:30, tarixli:30, url:/football/asia/asean-club-championship/] 2 uygun
+[5/58] ASIA Gulf Club Champions League ... [cedvel:12 komanda, fixtures:9, tarixli:9, url:/football/asia/gulf-club-champions-league/] 0 uygun
+[6/58] BOTSWANA Premier League ... [cedvel:16 komanda, fixtures:107, tarixli:35, url:/football/botswana/premier-league/] 2 uygun
+[7/58] COLOMBIA Primera A - Clausura - Quadrangular ... [cedvel:8 komanda, fixtures:4, tarixli:4, url:/football/colombia/primera-a/] 0 uygun
+[8/58] CYPRUS Cyprus Cup ... cedvel yoxdur (kubok/turnir?) - kecildi
+[9/58] DENMARK A-Liga Women ... [cedvel:10 komanda, fixtures:7, tarixli:7, url:/football/denmark/a-liga-women/] 0 uygun
+[10/58] DR CONGO Ligue 1 ... [cedvel:26 komanda, fixtures:106, tarixli:28, url:/football/dr-congo/ligue-1/] 0 uygun
+[11/58] EGYPT Premier League ... [cedvel:20 komanda, fixtures:96, tarixli:37, url:/football/egypt/premier-league/] 0 uygun
+[12/58] ENGLAND Championship ... [cedvel:24 komanda, fixtures:111, tarixli:37, url:/football/england/championship/] 2 uygun
+[13/58] ENGLAND EFL Trophy - Play Offs ... cedvel yoxdur (kubok/turnir?) - kecildi
+[14/58] ENGLAND Premier League Cup ... [cedvel:40 komanda, fixtures:7, tarixli:7, url:/football/england/premier-league-cup/] 0 uygun
+[15/58] EUROPE UEFA Youth League - League phase ... [cedvel:36 komanda, fixtures:18, tarixli:17, url:/football/europe/uefa-youth-league/] 0 uygun
+[16/58] EUROPE Premier League International Cup ... [cedvel:32 komanda, fixtures:24, tarixli:24, url:/football/europe/premier-league-international-cup/] 0 uygun
+[17/58] FRANCE Coupe de la Ligue Women ... [cedvel:20 komanda, fixtures:6, tarixli:6, url:/football/france/coupe-de-la-ligue-women/] 0 uygun
+[18/58] GUATEMALA Liga Nacional - Apertura - Play Offs ... cedvel yoxdur (kubok/turnir?) - kecildi
+[19/58] HONG KONG Premier League U22 ... [cedvel:11 komanda, fixtures:69, tarixli:34, url:/football/hong-kong/premier-league-u22/] 2 uygun
+[20/58] INDIA ISL ... [cedvel:13 komanda, fixtures:104, tarixli:39, url:/football/india/isl/] 0 uygun
+[21/58] INDIA IFL ... [cedvel:11 komanda, fixtures:62, tarixli:33, url:/football/india/ifl/] 0 uygun
+[22/58] INDONESIA Super League ... [cedvel:18 komanda, fixtures:104, tarixli:37, url:/football/indonesia/super-league/] 1 uygun
+[23/58] ITALY Serie B ... [cedvel:20 komanda, fixtures:115, tarixli:38, url:/football/italy/serie-b/] 1 uygun
+[24/58] ITALY Coppa Italia Serie D ... cedvel yoxdur (kubok/turnir?) - kecildi
+[25/58] JAPAN Emperors Cup ... cedvel yoxdur (kubok/turnir?) - kecildi
+[26/58] JAPAN WE League Women ... [cedvel:12 komanda, fixtures:67, tarixli:37, url:/football/japan/we-league-women/] 0 uygun
+[27/58] LEBANON Premier League ... [cedvel:12 komanda, fixtures:10, tarixli:10, url:/football/lebanon/premier-league/] 2 uygun
+[28/58] LIBYA Premier League ... [cedvel:28 komanda, fixtures:92, tarixli:39, url:/football/libya/premier-league/] 0 uygun
+[29/58] LUXEMBOURG BGL Ligue ... [cedvel:16 komanda, fixtures:113, tarixli:38, url:/football/luxembourg/bgl-ligue/] 0 uygun
+[30/58] MONTENEGRO Prva Crnogorska Liga ... [cedvel:10 komanda, fixtures:5, tarixli:5, url:/football/montenegro/prva-crnogorska-liga/] 0 uygun
+[31/58] MYANMAR M League ... [cedvel:12 komanda, fixtures:13, tarixli:13, url:/football/myanmar/m-league/] 1 uygun
+[32/58] NIGERIA NPFL ... [cedvel:20 komanda, fixtures:111, tarixli:36, url:/football/nigeria/npfl/] 0 uygun
+[33/58] NORTHERN IRELAND NIFL Premiership ... [cedvel:12 komanda, fixtures:85, tarixli:27, url:/football/northern-ireland/nifl-premiership/] 0 uygun
+[34/58] PERU Liga 1 - Play Offs ... cedvel yoxdur (kubok/turnir?) - kecildi
+[35/58] POLAND Polish Cup ... cedvel yoxdur (kubok/turnir?) - kecildi
+[36/58] REPUBLIC OF THE CONGO Ligue 1 ... [cedvel:18 komanda, fixtures:69, tarixli:36, url:/football/republic-of-the-congo/ligue-1/] 1 uygun
+[37/58] ROMANIA Superliga Women ... [cedvel:8 komanda, fixtures:1, tarixli:1, url:/football/romania/superliga-women/] 0 uygun
+[38/58] RWANDA Premier League ... [cedvel:18 komanda, fixtures:117, tarixli:29, url:/football/rwanda/premier-league/] 1 uygun
+[39/58] SAN MARINO Coppa Titano ... cedvel yoxdur (kubok/turnir?) - kecildi
+[40/58] SAUDI ARABIA Division 2 ... [cedvel:32 komanda, fixtures:111, tarixli:38, url:/football/saudi-arabia/division-2/] 4 uygun
+[41/58] SIERRA LEONE Premier League ... [cedvel:16 komanda, fixtures:50, tarixli:39, url:/football/sierra-leone/premier-league/] 0 uygun
+[42/58] SOUTH AFRICA Betway Premiership ... [cedvel:16 komanda, fixtures:103, tarixli:37, url:/football/south-africa/betway-premiership/] 0 uygun
+[43/58] SOUTH KOREA K League 1 - Relegation ... cedvel yoxdur (kubok/turnir?) - kecildi
+[44/58] SPAIN Liga F Women ... [cedvel:16 komanda, fixtures:116, tarixli:35, url:/football/spain/liga-f-women/] 1 uygun
+[45/58] SUDAN Premier League ... [cedvel:33 komanda, fixtures:52, tarixli:38, url:/football/sudan/premier-league/] 0 uygun
+[46/58] TAIWAN Premier League ... [cedvel:8 komanda, fixtures:50, tarixli:33, url:/football/taiwan/premier-league/] 1 uygun
+[47/58] TANZANIA Ligi Kuu Bara ... [cedvel:16 komanda, fixtures:105, tarixli:37, url:/football/tanzania/ligi-kuu-bara/] 0 uygun
+[48/58] THAILAND League Cup ... cedvel yoxdur (kubok/turnir?) - kecildi
+[49/58] TUNISIA Ligue Professionnelle 1 ... [cedvel:16 komanda, fixtures:38, tarixli:37, url:/football/tunisia/ligue-professionnelle-1/] 1 uygun
+[50/58] TURKEY Super Lig Women ... [cedvel:16 komanda, fixtures:111, tarixli:35, url:/football/turkey/super-lig-women/] 3 uygun
+[51/58] UGANDA Premier League ... [cedvel:18 komanda, fixtures:34, tarixli:34, url:/football/uganda/premier-league/] 1 uygun
+[52/58] UKRAINE Premier League ... [cedvel:16 komanda, fixtures:111, tarixli:30, url:/football/ukraine/premier-league/] 0 uygun
+[53/58] UKRAINE Persha Liga ... [cedvel:16 komanda, fixtures:97, tarixli:38, url:/football/ukraine/persha-liga/] 0 uygun
+[54/58] UZBEKISTAN Super League - Relegation - Play Offs ... cedvel yoxdur (kubok/turnir?) - kecildi
+[55/58] WALES Cymru Premier ... [cedvel:16 komanda, fixtures:89, tarixli:38, url:/football/wales/cymru-premier/] 0 uygun
+[56/58] WORLD FIFA Intercontinental Cup ... cedvel yoxdur (kubok/turnir?) - kecildi
+[57/58] WORLD Friendly International Women ... cedvel yoxdur (kubok/turnir?) - kecildi
+[58/58] ZAMBIA Super League ... [cedvel:20 komanda, fixtures:69, tarixli:31, url:/football/zambia/super-league/] 0 uygun
+
+=== NETICE ===
+
+--- 2/3 top komanda ile ---
+SAUDI ARABIA Division 2 |  | Al Nairea - Al Batin
+   -> Al Batin (13): yerler [3,2] Al Sahel (3-ci yer, ev, 14.12.) | Al Qwarah (2-ci yer, qonaq, 21.01.)
+TUNISIA Ligue Professionnelle 1 |  | Esperance Tunis - Hamam-Sousse
+   -> Esperance Tunis (4): yerler [3,1,-] Stade Tunisien (3-ci yer, qonaq, 13.12.) | Ben Guerdane (1-ci yer, qonaq, 19.12.)
+
+--- 1/3 top komanda ile ---
+ASIA ASEAN Club Championship |  | Kuching City FC - Borneo
+   -> Kuching City FC (4): yerler [2,-] Ho Chi Minh (2-ci yer, qonaq, 16.12.)
+ASIA ASEAN Club Championship |  | Ratchaburi - Manila Digger
+   -> Ratchaburi (5): yerler [3] Borneo (3-ci yer, qonaq, 16.12.)
+BOTSWANA Premier League |  | Tonota - Gaborone Utd
+   -> Tonota (3): yerler [2,-] Jwaneng Galaxy (2-ci yer, qonaq, 19.12.)
+BOTSWANA Premier League |  | Township Rollers - Sua Flamingoes
+   -> Township Rollers (9): yerler [1,-] Gaborone Utd (1-ci yer, qonaq, 19.12.)
+ENGLAND Championship |  | West Brom - Cardiff
+   -> West Brom (1): yerler [3,-,-] Stoke (3-ci yer, qonaq, 12.12.)
+ENGLAND Championship |  | Lincoln - Stoke
+   -> Stoke (3): yerler [1,-,-] West Brom (1-ci yer, ev, 12.12.)
+EUROPE Champions League - League phase | 21:45 | Betis - Como
+   -> Como (4): yerler [2] PSG (2-ci yer, ev, 21.01.)
+EUROPE Champions League - League phase | 21:45 | Slovan Bratislava - Shakhtar Donetsk
+   -> Shakhtar Donetsk (29): yerler [1] Real Madrid (1-ci yer, ev, 28.01.)
+HONG KONG Premier League U22 |  | North District U22 - Kitchee U22
+   -> North District U22 (6): yerler [2,-,-] Hong Kong Rangers U22 (2-ci yer, qonaq, 14.12.)
+HONG KONG Premier League U22 |  | Eastern AA U22 - Tai Po U22
+   -> Eastern AA U22 (8): yerler [3,-] Eastern District U22 (3-ci yer, ev, 14.12.)
+INDONESIA Super League |  | FC Bhayangkara - Garudayaksa
+   -> FC Bhayangkara (10): yerler [2,-,-] Persita (2-ci yer, qonaq, 14.12.)
+ITALY Serie B |  | Catanzaro - Entella
+   -> Catanzaro (15): yerler [2,-] Modena (2-ci yer, qonaq, 13.12.)
+LEBANON Premier League |  | Tadamon - Al Hikma
+   -> Al Hikma (8): yerler [1] Safa (1-ci yer, qonaq, 13.12.)
+LEBANON Premier League |  | Tripoli - Jwayya
+   -> Tripoli (9): yerler [2] Nejmeh SC (2-ci yer, ev, 14.12.)
+MYANMAR M League |  | Hantharwady Utd - Yangon Utd
+   -> Yangon Utd (3): yerler [2,-] Shan Utd (2-ci yer, ev, 14.12.)
+REPUBLIC OF THE CONGO Ligue 1 |  | V. Club Mokanda - Leopard
+   -> Leopard (4): yerler [1,-] Cheminots (1-ci yer, ev, 16.12.)
+RWANDA Premier League |  | Gorilla - Kigali FC
+   -> Kigali FC (15): yerler [1,-] Rayon Sport (1-ci yer, ev, 12.12.)
+SAUDI ARABIA Division 2 |  | Al Sahel - Baish
+   -> Baish (5): yerler [1] Al Ain (1-ci yer, qonaq, 21.01.)
+SAUDI ARABIA Division 2 |  | Mudhar Club - Al Taraji
+   -> Mudhar Club (14): yerler [1,-] Al Ain (1-ci yer, qonaq, 14.12.)
+SAUDI ARABIA Division 2 |  | Wej SC - Al Rayan
+   -> Al Rayan (12): yerler [2,-] Al Qwarah (2-ci yer, ev, 14.12.)
+SPAIN Liga F Women |  | Dep. A Coruna W - Real Sociedad W
+   -> Real Sociedad W (9): yerler [3,-] Atl. Madrid W (3-ci yer, ev, 13.12.)
+TAIWAN Premier League |  | Kaohsiung - Taiwan Steel
+   -> Kaohsiung (1): yerler [2,-,-] Hang Yuen (2-ci yer, qonaq, 13.12.)
+TURKEY Super Lig Women |  | Fenerbahce W - Hakkarigucu Spor W
+   -> Fenerbahce W (1): yerler [3,-,-] Trabzonspor W (3-ci yer, qonaq, 13.12.)
+TURKEY Super Lig Women |  | Haymanaspor W - Galatasaray W
+   -> Galatasaray W (4): yerler [2,-] Besiktas W (2-ci yer, ev, 13.12.)
+TURKEY Super Lig Women |  | Unye Kadin W - Trabzonspor W
+   -> Trabzonspor W (3): yerler [1,-] Fenerbahce W (1-ci yer, ev, 13.12.)
+UGANDA Premier League |  | Police - Maroons
+   -> Police (10): yerler [1,-,-] BUL (1-ci yer, ev, 14.12.)
+
+Cemi 28 uygun. Fayl: top_reqib_2026-12-09.csv
+[diaq] oyun sayi: ilk=191, tabdan sonra=100, surusdurmeden sonra=100
+10.12.2026: 100 oyun tapildi
+40 liqa
+[1/40] EUROPE Champions League - League phase ... [cedvel:36 komanda, fixtures:45, tarixli:39, url:/football/europe/champions-league/] 1 uygun
+[2/40] EUROPE Europa League - League phase ... [cedvel:36 komanda, fixtures:54, tarixli:31, url:/football/europe/europa-league/] 1 uygun
+[3/40] EUROPE Conference League - League phase ... [cedvel:36 komanda, fixtures:36, tarixli:36, url:/football/europe/conference-league/] 3 uygun
+[4/40] WORLD World Cup U17 - Play Offs ... cedvel yoxdur (kubok/turnir?) - kecildi
+[5/40] ALGERIA Ligue 1 ... [cedvel:16 komanda, fixtures:111, tarixli:34, url:/football/algeria/ligue-1/] 1 uygun
+[6/40] ASIA ASEAN Club Championship ... [cedvel:14 komanda, fixtures:30, tarixli:30, url:/football/asia/asean-club-championship/] 2 uygun
+[7/40] BOTSWANA Premier League ... [cedvel:16 komanda, fixtures:107, tarixli:25, url:/football/botswana/premier-league/] 0 uygun
+[8/40] CAMEROON Elite One ... [cedvel:14 komanda, fixtures:110, tarixli:36, url:/football/cameroon/elite-one/] 0 uygun
+[9/40] COLOMBIA Primera A - Clausura - Quadrangular ... [cedvel:8 komanda, fixtures:4, tarixli:4, url:/football/colombia/primera-a/] 0 uygun
+[10/40] COSTA RICA Primera Division - Apertura - Play Offs ... [cedvel:10 komanda, fixtures:94, tarixli:34, url:/football/costa-rica/primera-division/] 1 uygun
+[11/40] DR CONGO Ligue 1 ... [cedvel:26 komanda, fixtures:106, tarixli:28, url:/football/dr-congo/ligue-1/] 1 uygun
+[12/40] EGYPT Premier League ... [cedvel:20 komanda, fixtures:96, tarixli:37, url:/football/egypt/premier-league/] 2 uygun
+[13/40] ENGLAND Championship ... [cedvel:24 komanda, fixtures:111, tarixli:36, url:/football/england/championship/] 0 uygun
+[14/40] FRANCE Ligue 3 ... [cedvel:18 komanda, fixtures:117, tarixli:37, url:/football/france/ligue-3/] 0 uygun
+[15/40] HONDURAS Liga Nacional - Apertura - Play Offs ... cedvel yoxdur (kubok/turnir?) - kecildi
+[16/40] INDIA ISL ... [cedvel:13 komanda, fixtures:104, tarixli:39, url:/football/india/isl/] 0 uygun
+[17/40] INDIA I-League 3 - Promotion Group ... [cedvel:6 komanda, fixtures:9, tarixli:9, url:/football/india/i-league-3/] 3 uygun
+[18/40] INDIA IWL Women ... [cedvel:8 komanda, fixtures:36, tarixli:34, url:/football/india/iwl-women/] 0 uygun
+[19/40] INDONESIA Super League ... [cedvel:18 komanda, fixtures:104, tarixli:37, url:/football/indonesia/super-league/] 0 uygun
+[20/40] IRAQ Stars League ... [cedvel:20 komanda, fixtures:120, tarixli:38, url:/football/iraq/stars-league/] 0 uygun
+[21/40] KUWAIT Division 1 ... [cedvel:7 komanda, fixtures:48, tarixli:34, url:/football/kuwait/division-1/] 1 uygun
+[22/40] LEBANON Premier League ... [cedvel:12 komanda, fixtures:10, tarixli:10, url:/football/lebanon/premier-league/] 0 uygun
+[23/40] MEXICO Liga MX Women - Apertura - Play Offs ... cedvel yoxdur (kubok/turnir?) - kecildi
+[24/40] MONTENEGRO Prva Crnogorska Liga ... [cedvel:10 komanda, fixtures:5, tarixli:5, url:/football/montenegro/prva-crnogorska-liga/] 0 uygun
+[25/40] MOROCCO Botola Pro ... [cedvel:16 komanda, fixtures:9, tarixli:9, url:/football/morocco/botola-pro/] 0 uygun
+[26/40] REPUBLIC OF THE CONGO Ligue 1 ... [cedvel:18 komanda, fixtures:69, tarixli:36, url:/football/republic-of-the-congo/ligue-1/] 2 uygun
+[27/40] SAUDI ARABIA Saudi Professional League ... [cedvel:18 komanda, fixtures:110, tarixli:36, url:/football/saudi-arabia/saudi-professional-league/] 2 uygun
+[28/40] SAUDI ARABIA Division 2 ... [cedvel:32 komanda, fixtures:111, tarixli:38, url:/football/saudi-arabia/division-2/] 2 uygun
+[29/40] SAUDI ARABIA Premier League Women ... [cedvel:8 komanda, fixtures:28, tarixli:28, url:/football/saudi-arabia/premier-league-women/] 1 uygun
+[30/40] SERBIA Mozzart Bet Super Liga ... [cedvel:14 komanda, fixtures:57, tarixli:38, url:/football/serbia/mozzart-bet-super-liga/] 0 uygun
+[31/40] SERBIA Mozzart Bet Prva Liga ... [cedvel:16 komanda, fixtures:76, tarixli:37, url:/football/serbia/mozzart-bet-prva-liga/] 2 uygun
+[32/40] SEYCHELLES Premier League ... [cedvel:10 komanda, fixtures:60, tarixli:36, url:/football/seychelles/premier-league/] 1 uygun
+[33/40] SPAIN LaLiga2 ... [cedvel:22 komanda, fixtures:113, tarixli:38, url:/football/spain/laliga2/] 0 uygun
+[34/40] SUDAN Premier League ... [cedvel:33 komanda, fixtures:52, tarixli:38, url:/football/sudan/premier-league/] 4 uygun
+[35/40] SYRIA Premier League ... [cedvel:14 komanda, fixtures:29, tarixli:29, url:/football/syria/premier-league/] 1 uygun
+[36/40] THAILAND League Cup ... cedvel yoxdur (kubok/turnir?) - kecildi
+[37/40] TUNISIA Ligue Professionnelle 1 ... [cedvel:16 komanda, fixtures:38, tarixli:37, url:/football/tunisia/ligue-professionnelle-1/] 0 uygun
+[38/40] TURKEY 1. Lig ... [cedvel:20 komanda, fixtures:111, tarixli:36, url:/football/turkey/1-lig/] 1 uygun
+[39/40] UGANDA Premier League ... [cedvel:18 komanda, fixtures:34, tarixli:34, url:/football/uganda/premier-league/] 0 uygun
+[40/40] WORLD Friendly International ... cedvel yoxdur (kubok/turnir?) - kecildi
+
+=== NETICE ===
+
+--- 2/3 top komanda ile ---
+EGYPT Premier League |  | Abu Qir Semad - Smouha
+   -> Smouha (10): yerler [2,1,-] Zamalek (2-ci yer, ev, 14.12.) | Pyramids (1-ci yer, ev, 23.12.)
+INDIA I-League 3 - Promotion Group |  | Kickstart - Nongkseh
+   -> Kickstart (1): yerler [3,2] Godavari (3-ci yer, ev, 12.12.) | CD Salgaocar (2-ci yer, qonaq, 14.12.)
+SERBIA Mozzart Bet Prva Liga |  | Metalac - Vozdovac
+   -> Vozdovac (8): yerler [1,2] TSC (1-ci yer, qonaq, 13.02.) | Javor (2-ci yer, ev, 17.02.)
+SUDAN Premier League |  | Al Shabab Al Managil - Merikh Kosti
+   -> Al Shabab Al Managil (5): yerler [2,1] Madani (2-ci yer, qonaq, 14.12.) | Al Hilal Manaqil (1-ci yer, qonaq, 24.12.)
+SUDAN Premier League |  | Zamala Ruwaba - Al Merreikh Obeid
+   -> Zamala Ruwaba (4): yerler [1,2] Al Hilal Manaqil (1-ci yer, ev, 15.12.) | Madani (2-ci yer, ev, 24.12.)
+TURKEY 1. Lig |  | Umraniyespor - Boluspor
+   -> Umraniyespor (13): yerler [3,1,-] Batman Petrolspor (3-ci yer, ev, 13.12.) | Bursaspor (1-ci yer, qonaq, 20.12.)
+
+--- 1/3 top komanda ile ---
+ALGERIA Ligue 1 |  | MC Alger - ES Setif
+   -> ES Setif (10): yerler [2,-] Olympique Akbou (2-ci yer, qonaq, 18.12.)
+ASIA ASEAN Club Championship |  | Lion City - Persib Bandung
+   -> Persib Bandung (2): yerler [1,-] Johor DT (1-ci yer, ev, 17.12.)
+ASIA ASEAN Club Championship |  | Johor DT - Shan Utd
+   -> Johor DT (1): yerler [2] Persib Bandung (2-ci yer, qonaq, 17.12.)
+COSTA RICA Primera Division - Apertura - Play Offs |  | Alajuelense - Saprissa
+   -> Saprissa (6): yerler [1,-,-] Alajuelense (1-ci yer, ev, 13.12.)
+DR CONGO Ligue 1 |  | Mazembe - Sanga Balende
+   -> Sanga Balende (7): yerler [1,-] St Eloi Lupopo (1-ci yer, ev, 14.12.)
+EGYPT Premier League |  | Asyut Petroleum - ZED
+   -> Asyut Petroleum (18): yerler [3,-,-] Al Ahly (3-ci yer, qonaq, 14.12.)
+EUROPE Champions League - League phase | 00:00 | LASK - Fenerbahce
+   -> LASK (24): yerler [2,-] Real Madrid (2-ci yer, qonaq, 20.01.)
+EUROPE Conference League - League phase | 21:45 | FC Copenhagen - Lugano
+   -> Lugano (6): yerler [3] St. Truiden (3-ci yer, ev, 18.12.)
+EUROPE Conference League - League phase | 21:45 | Freiburg - Panathinaikos
+   -> Panathinaikos (5): yerler [2] Brighton (2-ci yer, ev, 18.12.)
+EUROPE Conference League - League phase | 21:45 | Lincoln Red Imps - Midtjylland
+   -> Lincoln Red Imps (29): yerler [1] Monaco (1-ci yer, qonaq, 18.12.)
+EUROPE Europa League - League phase | 21:45 | H. Beer Sheva - Juventus
+   -> Juventus (2): yerler [3] Ferencvaros (3-ci yer, qonaq, 21.01.)
+INDIA I-League 3 - Promotion Group |  | Godavari - Garhwal Heroes
+   -> Godavari (3): yerler [1,-] Kickstart (1-ci yer, qonaq, 12.12.)
+INDIA I-League 3 - Promotion Group |  | Godavari - Garhwal Heroes
+   -> Garhwal Heroes (4): yerler [2,-] CD Salgaocar (2-ci yer, qonaq, 12.12.)
+KUWAIT Division 1 |  | Yarmouk - Ittihad Al-Shorta
+   -> Yarmouk (2): yerler [1,-,-] Al Jazira (1-ci yer, qonaq, 16.12.)
+REPUBLIC OF THE CONGO Ligue 1 |  | Pontenegrine - KFA
+   -> Pontenegrine (6): yerler [3,-] V. Club Mokanda (3-ci yer, qonaq, 17.12.)
+REPUBLIC OF THE CONGO Ligue 1 |  | Pontenegrine - KFA
+   -> KFA (5): yerler [2,2] Nathalys (2-ci yer, qonaq, 17.12.) | Nathalys (2-ci yer, ev, 24.01.)
+SAUDI ARABIA Division 2 |  | Al Washm - Al Qous
+   -> Al Washm (6): yerler [1] Al Sharq (1-ci yer, ev, 22.01.)
+SAUDI ARABIA Division 2 |  | Jerash - Al Arabi
+   -> Jerash (13): yerler [2] Al Shoalah (2-ci yer, qonaq, 22.01.)
+SAUDI ARABIA Premier League Women |  | Neom SC W - Al Nassr W
+   -> Al Nassr W (1): yerler [3] Al Ittihad W (3-ci yer, ev, 12.02.)
+SAUDI ARABIA Saudi Professional League |  | Abha - Al Riyadh
+   -> Abha (18): yerler [1] Al Hilal (1-ci yer, qonaq, 17.12.)
+SAUDI ARABIA Saudi Professional League |  | Al Diriyah - Al Fayha
+   -> Al Fayha (12): yerler [2,-] Al Nassr (2-ci yer, ev, 16.12.)
+SERBIA Mozzart Bet Prva Liga |  | Graficar Beograd - Proleter 023
+   -> Graficar Beograd (14): yerler [3,-,-] Borac 1926 (3-ci yer, ev, 13.02.)
+SEYCHELLES Premier League |  | Foresters FC - Rovers
+   -> Foresters FC (3): yerler [1,-,-] Bel Air (1-ci yer, qonaq, 18.12.)
+SUDAN Premier League |  | Al Saham Ad Damer - Alamal Atbara
+   -> Al Saham Ad Damer (5): yerler [2,-] Alfalah Atbra (2-ci yer, ev, 15.12.)
+SUDAN Premier League |  | Al Shabab Al Managil - Merikh Kosti
+   -> Merikh Kosti (6): yerler [3,-] Al Merreikh Obeid (3-ci yer, ev, 15.12.)
+SYRIA Premier League |  | Al Jaish - Damascus Al Ahli
+   -> Damascus Al Ahli (12): yerler [1,-,-] Al Karamah (1-ci yer, ev, 19.12.)
+
+Cemi 32 uygun. Fayl: top_reqib_2026-12-10.csv
+[diaq] oyun sayi: ilk=181, tabdan sonra=185, surusdurmeden sonra=185
+11.12.2026: 185 oyun tapildi
+85 liqa
+[1/85] EUROPE Europa League - League phase ... [cedvel:36 komanda, fixtures:54, tarixli:38, url:/football/europe/europa-league/] 3 uygun
+[2/85] EUROPE Conference League - League phase ... [cedvel:36 komanda, fixtures:36, tarixli:36, url:/football/europe/conference-league/] 0 uygun
+[3/85] FRANCE Ligue 1 ... [cedvel:18 komanda, fixtures:117, tarixli:39, url:/football/france/ligue-1/] 0 uygun
+[4/85] GERMANY Bundesliga ... [cedvel:18 komanda, fixtures:117, tarixli:26, url:/football/germany/bundesliga/] 0 uygun
+[5/85] ITALY Serie A ... [cedvel:20 komanda, fixtures:120, tarixli:37, url:/football/italy/serie-a/] 1 uygun
+[6/85] ALGERIA Ligue 1 ... [cedvel:16 komanda, fixtures:111, tarixli:34, url:/football/algeria/ligue-1/] 0 uygun
+[7/85] AUSTRALIA A-League ... [cedvel:12 komanda, fixtures:105, tarixli:40, url:/football/australia/a-league/] 0 uygun
+[8/85] AUSTRALIA Australian Championship - Play Offs ... cedvel yoxdur (kubok/turnir?) - kecildi
+[9/85] AUSTRALIA A-League Women ... [cedvel:11 komanda, fixtures:81, tarixli:40, url:/football/australia/a-league-women/] 3 uygun
+[10/85] AUSTRIA Bundesliga ... [cedvel:12 komanda, fixtures:42, tarixli:38, url:/football/austria/bundesliga/] 1 uygun
+[11/85] AUSTRIA 2. Liga ... [cedvel:16 komanda, fixtures:112, tarixli:37, url:/football/austria/2-liga/] 3 uygun
+[12/85] AZERBAIJAN Premier League ... [cedvel:12 komanda, fixtures:110, tarixli:35, url:/football/azerbaijan/premier-league/] 2 uygun
+[13/85] BAHRAIN Premier League ... [cedvel:12 komanda, fixtures:12, tarixli:12, url:/football/bahrain/premier-league/] 2 uygun
+[14/85] BANGLADESH BFL ... [cedvel:13 komanda, fixtures:37, tarixli:35, url:/football/bangladesh/bfl/] 0 uygun
+[15/85] BELGIUM Jupiler Pro League ... [cedvel:18 komanda, fixtures:117, tarixli:36, url:/football/belgium/jupiler-pro-league/] 1 uygun
+[16/85] BELGIUM Challenger Pro League ... [cedvel:15 komanda, fixtures:113, tarixli:36, url:/football/belgium/challenger-pro-league/] 1 uygun
+[17/85] BOTSWANA Premier League ... [cedvel:16 komanda, fixtures:107, tarixli:35, url:/football/botswana/premier-league/] 0 uygun
+[18/85] BULGARIA Bulgarian Cup ... cedvel yoxdur (kubok/turnir?) - kecildi
+[19/85] BURKINA FASO Premier League ... [cedvel:16 komanda, fixtures:104, tarixli:37, url:/football/burkina-faso/premier-league/] 0 uygun
+[20/85] CAMEROON Elite One ... [cedvel:14 komanda, fixtures:110, tarixli:36, url:/football/cameroon/elite-one/] 0 uygun
+[21/85] CHILE Copa Chile - Play Offs ... cedvel yoxdur (kubok/turnir?) - kecildi
+[22/85] COSTA RICA Primera Division - Apertura - Play Offs ... [cedvel:10 komanda, fixtures:94, tarixli:34, url:/football/costa-rica/primera-division/] 1 uygun
+[23/85] CYPRUS Division 2 ... [cedvel:16 komanda, fixtures:40, tarixli:37, url:/football/cyprus/division-2/] 0 uygun
+[24/85] DR CONGO Ligue 1 ... [cedvel:26 komanda, fixtures:106, tarixli:28, url:/football/dr-congo/ligue-1/] 2 uygun
+[25/85] ECUADOR Copa Ecuador ... cedvel yoxdur (kubok/turnir?) - kecildi
+[26/85] ENGLAND League One ... [cedvel:24 komanda, fixtures:110, tarixli:35, url:/football/england/league-one/] 0 uygun
+[27/85] ENGLAND Premier League Cup ... [cedvel:40 komanda, fixtures:7, tarixli:7, url:/football/england/premier-league-cup/] 0 uygun
+[28/85] ENGLAND WSL ... [cedvel:14 komanda, fixtures:105, tarixli:36, url:/football/england/wsl/] 1 uygun
+[29/85] ETHIOPIA Premier League ... [cedvel:18 komanda, fixtures:112, tarixli:35, url:/football/ethiopia/premier-league/] 1 uygun
+[30/85] FRANCE Ligue 2 ... [cedvel:18 komanda, fixtures:117, tarixli:38, url:/football/france/ligue-2/] 2 uygun
+[31/85] GERMANY 2. Bundesliga ... [cedvel:18 komanda, fixtures:117, tarixli:36, url:/football/germany/2-bundesliga/] 0 uygun
+[32/85] GERMANY 3. Liga ... [cedvel:20 komanda, fixtures:120, tarixli:36, url:/football/germany/3-liga/] 1 uygun
+[33/85] GERMANY Bundesliga Women ... [cedvel:14 komanda, fixtures:105, tarixli:36, url:/football/germany/bundesliga-women/] 0 uygun
+[34/85] GHANA Division One League ... [cedvel:48 komanda, fixtures:144, tarixli:38, url:/football/ghana/division-one-league/] 0 uygun
+[35/85] GUATEMALA Liga Nacional - Apertura - Play Offs ... cedvel yoxdur (kubok/turnir?) - kecildi
+[36/85] HONDURAS Liga Nacional - Apertura - Play Offs ... cedvel yoxdur (kubok/turnir?) - kecildi
+[37/85] INDIA IWL Women ... [cedvel:8 komanda, fixtures:36, tarixli:35, url:/football/india/iwl-women/] 1 uygun
+[38/85] IRAQ Stars League ... [cedvel:20 komanda, fixtures:120, tarixli:37, url:/football/iraq/stars-league/] 2 uygun
+[39/85] ISRAEL Ligat ha'Al ... [cedvel:14 komanda, fixtures:91, tarixli:30, url:/football/israel/ligat-ha-al/] 0 uygun
+[40/85] ISRAEL Leumit League ... [cedvel:16 komanda, fixtures:112, tarixli:30, url:/football/israel/leumit-league/] 2 uygun
+[41/85] ITALY Serie C - Group C ... [cedvel:20 komanda, fixtures:120, tarixli:36, url:/football/italy/serie-c-group-c/] 1 uygun
+[42/85] ITALY Primavera 1 ... [cedvel:20 komanda, fixtures:120, tarixli:36, url:/football/italy/primavera-1/] 1 uygun
+[43/85] JORDAN Premier League ... [cedvel:10 komanda, fixtures:15, tarixli:15, url:/football/jordan/premier-league/] 2 uygun
+[44/85] KENYA Premier League ... [cedvel:18 komanda, fixtures:117, tarixli:29, url:/football/kenya/premier-league/] 7 uygun
+[45/85] KOSOVO Superliga ... [cedvel:10 komanda, fixtures:10, tarixli:10, url:/football/kosovo/superliga/] 0 uygun
+[46/85] LIBYA Premier League ... [cedvel:28 komanda, fixtures:92, tarixli:39, url:/football/libya/premier-league/] 1 uygun
+[47/85] MALAYSIA Super League ... [cedvel:12 komanda, fixtures:82, tarixli:35, url:/football/malaysia/super-league/] 1 uygun
+[48/85] MALTA Premier League - First stage - Play Out ... [cedvel:6 komanda, fixtures:6, tarixli:6, url:/football/malta/premier-league/] 0 uygun
+[49/85] MAURITIUS Super League ... [cedvel:10 komanda, fixtures:5, tarixli:5, url:/football/mauritius/super-league/] 0 uygun
+[50/85] MEXICO Liga MX - Apertura - Play Offs ... cedvel yoxdur (kubok/turnir?) - kecildi
+[51/85] MOROCCO Botola Pro ... [cedvel:16 komanda, fixtures:9, tarixli:9, url:/football/morocco/botola-pro/] 0 uygun
+[52/85] NETHERLANDS Eerste Divisie ... [cedvel:20 komanda, fixtures:108, tarixli:26, url:/football/netherlands/eerste-divisie/] 3 uygun
+[53/85] NETHERLANDS KNVB Beker Women ... cedvel yoxdur (kubok/turnir?) - kecildi
+[54/85] NIGERIA NPFL ... [cedvel:20 komanda, fixtures:111, tarixli:36, url:/football/nigeria/npfl/] 0 uygun
+[55/85] NORTHERN IRELAND NIFL Premiership ... [cedvel:12 komanda, fixtures:85, tarixli:37, url:/football/northern-ireland/nifl-premiership/] 1 uygun
+[56/85] NORTHERN IRELAND NIFL Championship ... [cedvel:16 komanda, fixtures:90, tarixli:37, url:/football/northern-ireland/nifl-championship/] 0 uygun
+[57/85] OMAN Professional League ... [cedvel:14 komanda, fixtures:20, tarixli:20, url:/football/oman/professional-league/] 1 uygun
+[58/85] POLAND Ekstraklasa ... [cedvel:18 komanda, fixtures:110, tarixli:37, url:/football/poland/ekstraklasa/] 1 uygun
+[59/85] POLAND Division 1 ... [cedvel:18 komanda, fixtures:117, tarixli:38, url:/football/poland/division-1/] 0 uygun
+[60/85] PORTUGAL Liga 3 ... [cedvel:20 komanda, fixtures:69, tarixli:37, url:/football/portugal/liga-3/] 0 uygun
+[61/85] REPUBLIC OF THE CONGO Ligue 1 ... [cedvel:18 komanda, fixtures:69, tarixli:36, url:/football/republic-of-the-congo/ligue-1/] 0 uygun
+[62/85] ROMANIA Superliga ... [cedvel:16 komanda, fixtures:96, tarixli:38, url:/football/romania/superliga/] 0 uygun
+[63/85] ROMANIA Liga 2 ... [cedvel:22 komanda, fixtures:55, tarixli:37, url:/football/romania/liga-2/] 0 uygun
+[64/85] SAUDI ARABIA Saudi Professional League ... [cedvel:18 komanda, fixtures:110, tarixli:36, url:/football/saudi-arabia/saudi-professional-league/] 0 uygun
+[65/85] SAUDI ARABIA Division 1 ... [cedvel:18 komanda, fixtures:47, tarixli:34, url:/football/saudi-arabia/division-1/] 1 uygun
+[66/85] SAUDI ARABIA Premier League Women ... [cedvel:8 komanda, fixtures:28, tarixli:28, url:/football/saudi-arabia/premier-league-women/] 1 uygun
+[67/85] SCOTLAND Championship ... [cedvel:10 komanda, fixtures:97, tarixli:36, url:/football/scotland/championship/] 0 uygun
+[68/85] SCOTLAND SWPL 1 Women ... [cedvel:10 komanda, fixtures:30, tarixli:30, url:/football/scotland/swpl-1-women/] 2 uygun
+[69/85] SEYCHELLES Premier League ... [cedvel:10 komanda, fixtures:60, tarixli:36, url:/football/seychelles/premier-league/] 2 uygun
+[70/85] SIERRA LEONE Premier League ... [cedvel:16 komanda, fixtures:50, tarixli:39, url:/football/sierra-leone/premier-league/] 1 uygun
+[71/85] SOUTH AFRICA Motsepe Foundation Championship ... [cedvel:16 komanda, fixtures:110, tarixli:37, url:/football/south-africa/motsepe-foundation-championship/] 1 uygun
+[72/85] SPAIN LaLiga2 ... [cedvel:22 komanda, fixtures:113, tarixli:37, url:/football/spain/laliga2/] 0 uygun
+[73/85] SPAIN Primera RFEF - Group 2 ... [cedvel:20 komanda, fixtures:120, tarixli:37, url:/football/spain/primera-rfef-group-2/] 0 uygun
+[74/85] SUDAN Premier League ... [cedvel:33 komanda, fixtures:52, tarixli:31, url:/football/sudan/premier-league/] 2 uygun
+[75/85] SURINAME SML ... [cedvel:11 komanda, fixtures:2, tarixli:2, url:/football/suriname/sml/] 0 uygun
+[76/85] SWITZERLAND Challenge League ... [cedvel:10 komanda, fixtures:10, tarixli:10, url:/football/switzerland/challenge-league/] 2 uygun
+[77/85] SYRIA Premier League ... [cedvel:14 komanda, fixtures:29, tarixli:29, url:/football/syria/premier-league/] 2 uygun
+[78/85] TANZANIA Ligi Kuu Bara ... [cedvel:16 komanda, fixtures:105, tarixli:37, url:/football/tanzania/ligi-kuu-bara/] 1 uygun
+[79/85] TURKEY Super Lig ... [cedvel:18 komanda, fixtures:117, tarixli:37, url:/football/turkey/super-lig/] 0 uygun
+[80/85] TURKEY 1. Lig ... [cedvel:20 komanda, fixtures:111, tarixli:36, url:/football/turkey/1-lig/] 1 uygun
+[81/85] UGANDA Premier League ... [cedvel:18 komanda, fixtures:34, tarixli:34, url:/football/uganda/premier-league/] 1 uygun
+[82/85] VIETNAM V.League 1 ... [cedvel:14 komanda, fixtures:113, tarixli:35, url:/football/vietnam/v-league-1/] 0 uygun
+[83/85] WALES FAW Welsh Cup ... cedvel yoxdur (kubok/turnir?) - kecildi
+[84/85] WORLD Club Friendly ... cedvel yoxdur (kubok/turnir?) - kecildi
+[85/85] WORLD Friendly International Women ... cedvel yoxdur (kubok/turnir?) - kecildi
+
+=== NETICE ===
+
+--- 2/3 top komanda ile ---
+COSTA RICA Primera Division - Apertura - Play Offs |  | Sporting FC - Cartagines
+   -> Sporting FC (8): yerler [2,2,1] Cartagines (2-ci yer, qonaq, 13.12.) | Cartagines (2-ci yer, qonaq, 18.01.) | Alajuelense (1-ci yer, ev, 25.01.)
+SEYCHELLES Premier League |  | Anse Reunion - Cote d'Or
+   -> Anse Reunion (4): yerler [2,1,-] Bazar Brothers (2-ci yer, qonaq, 19.12.) | Bel Air (1-ci yer, ev, 30.01.)
+
+--- 1/3 top komanda ile ---
+AUSTRALIA A-League Women |  | Adelaide W - Sydney W
+   -> Adelaide W (10): yerler [2,-,-] Central Coast Mariners W (2-ci yer, ev, 27.12.)
+AUSTRALIA A-League Women |  | Adelaide W - Sydney W
+   -> Sydney W (9): yerler [2,-,-] Central Coast Mariners W (2-ci yer, ev, 20.12.)
+AUSTRALIA A-League Women |  | WS Wanderers W - Newcastle W
+   -> WS Wanderers W (7): yerler [1,-,-] Perth W (1-ci yer, qonaq, 19.12.)
+AUSTRIA 2. Liga |  | Admira - Floridsdorfer AC
+   -> Floridsdorfer AC (5): yerler [1] BW Linz (1-ci yer, ev, 26.02.)
+AUSTRIA 2. Liga |  | Amstetten - Kapfenberg
+   -> Amstetten (8): yerler [3] Admira (3-ci yer, qonaq, 26.02.)
+AUSTRIA 2. Liga |  | ASK Voitsberg - BW Linz
+   -> ASK Voitsberg (7): yerler [2] First Vienna (2-ci yer, qonaq, 26.02.)
+AUSTRIA Bundesliga |  | A. Lustenau - Hartberg
+   -> A. Lustenau (10): yerler [2,-,-] Salzburg (2-ci yer, ev, 23.01.)
+AZERBAIJAN Premier League |  | Shamakhi - Sumqayit
+   -> Sumqayit (10): yerler [3,-,-] Sabah FC (3-ci yer, qonaq, 17.12.)
+AZERBAIJAN Premier League |  | Gabala - Kapaz
+   -> Gabala (8): yerler [1,-] Neftci Baku (1-ci yer, qonaq, 20.12.)
+BAHRAIN Premier League |  | Aali Club - Al Ahli Manama
+   -> Aali Club (11): yerler [3] Al Ittifaq (3-ci yer, qonaq, 25.12.)
+BAHRAIN Premier League |  | Aali Club - Al Ahli Manama
+   -> Al Ahli Manama (6): yerler [2] Al Riffa (2-ci yer, ev, 26.12.)
+BELGIUM Challenger Pro League |  | Eupen - Gent U23
+   -> Eupen (3): yerler [2,-] Dender (2-ci yer, qonaq, 19.12.)
+BELGIUM Jupiler Pro League |  | Genk - Leuven
+   -> Genk (7): yerler [3] Charleroi (3-ci yer, qonaq, 19.12.)
+DR CONGO Ligue 1 |  | Blessing - Don Bosco
+   -> Blessing (5): yerler [3,-] Simba (3-ci yer, qonaq, 15.12.)
+DR CONGO Ligue 1 |  | Blessing - Don Bosco
+   -> Don Bosco (9): yerler [3] Simba (3-ci yer, ev, 10.02.)
+ENGLAND WSL |  | Everton W - Arsenal W
+   -> Everton W (11): yerler [2,-] Manchester City W (2-ci yer, qonaq, 20.12.)
+ETHIOPIA Premier League |  | Ethiopia Nigd Bank - Halaba Ketema
+   -> Halaba Ketema (12): yerler [2,-] Mechal (2-ci yer, qonaq, 20.12.)
+EUROPE Europa League - League phase | 00:00 | Lech Poznan - Ferencvaros
+   -> Ferencvaros (3): yerler [2,-] Juventus (2-ci yer, ev, 21.01.)
+EUROPE Europa League - League phase | 00:00 | Levski Sofia - Lillestrom
+   -> Lillestrom (33): yerler [1,-] Bournemouth (1-ci yer, ev, 21.01.)
+EUROPE Europa League - League phase | 00:00 | Real Sociedad - Torreense
+   -> Real Sociedad (27): yerler [2] Juventus (2-ci yer, qonaq, 29.01.)
+FRANCE Ligue 2 |  | Guingamp - Dijon
+   -> Guingamp (11): yerler [3,-] Montpellier (3-ci yer, qonaq, 02.01.)
+FRANCE Ligue 2 |  | Nantes - Annecy
+   -> Annecy (8): yerler [1] St Etienne (1-ci yer, ev, 04.01.)
+GERMANY 3. Liga |  | Viktoria Koln - Dusseldorf
+   -> Dusseldorf (12): yerler [3] RW Essen (3-ci yer, ev, 20.12.)
+INDIA IWL Women |  | Gokulam Kerala W - Juba Sangha W
+   -> Juba Sangha W (7): yerler [3,-,-] East Bengal W (3-ci yer, qonaq, 14.12.)
+IRAQ Stars League |  | Al Karkh - Al Minaa
+   -> Al Karkh (18): yerler [2,-] Newroz (2-ci yer, qonaq, 25.12.)
+IRAQ Stars League |  | Al Karma - Al Talaba
+   -> Al Karma (1): yerler [3,-] Al Zawraa (3-ci yer, qonaq, 25.12.)
+ISRAEL Leumit League |  | Kiryat Yam - Maccabi Jaffa
+   -> Maccabi Jaffa (15): yerler [1,-] SC Ashdod (1-ci yer, ev, 21.12.)
+ISRAEL Leumit League |  | MS Kafr Qasim - Hapoel Kfar Shalem
+   -> Hapoel Kfar Shalem (3): yerler [2,-] Bnei Yehuda (2-ci yer, ev, 21.12.)
+ITALY Primavera 1 |  | Albinoleffe U20 - Monza U20
+   -> Albinoleffe U20 (20): yerler [1,-] AS Roma U20 (1-ci yer, qonaq, 17.12.)
+ITALY Serie A | 23:45 | Udinese - Frosinone
+   -> Frosinone (6): yerler [1,-,-] Lazio (1-ci yer, ev, 18.12.)
+ITALY Serie C - Group C |  | Salernitana - Audace Cerignola
+   -> Audace Cerignola (4): yerler [2,-,-] Bari (2-ci yer, ev, 19.12.)
+JORDAN Premier League |  | Al Buqaa - Al Hussein
+   -> Al Buqaa (7): yerler [1,-] Al Faisaly Amman (1-ci yer, qonaq, 26.12.)
+JORDAN Premier League |  | Al Wehdat - Al Salt
+   -> Al Wehdat (4): yerler [3,-] Al Ramtha (3-ci yer, qonaq, 24.12.)
+KENYA Premier League |  | 3K FC - Ulinzi Stars
+   -> Ulinzi Stars (14): yerler [2] Gor Mahia (2-ci yer, qonaq, 17.12.)
+KENYA Premier League |  | KCB - Leopards
+   -> KCB (1): yerler [3] Police FC (3-ci yer, ev, 15.12.)
+KENYA Premier League |  | Mathare Utd. - Police FC
+   -> Police FC (3): yerler [1] KCB (1-ci yer, qonaq, 15.12.)
+KENYA Premier League |  | Posta Rangers - Mara Sugar
+   -> Mara Sugar (6): yerler [2,-,-] Gor Mahia (2-ci yer, ev, 12.12.)
+KENYA Premier League |  | Ulinzi Stars - KCB
+   -> Ulinzi Stars (14): yerler [2] Gor Mahia (2-ci yer, qonaq, 17.12.)
+KENYA Premier League |  | Ulinzi Stars - KCB
+   -> KCB (1): yerler [3] Police FC (3-ci yer, ev, 15.12.)
+KENYA Premier League |  | Police FC - Tusker
+   -> Police FC (3): yerler [1] KCB (1-ci yer, qonaq, 15.12.)
+LIBYA Premier League |  | Olympic Azzaweya - Al Malaab El Libby
+   -> Al Malaab El Libby (9): yerler [1,-] Asswehly (1-ci yer, ev, 17.12.)
+MALAYSIA Super League |  | Sabah - Kuala Lumpur City
+   -> Sabah (5): yerler [2] Johor DT (2-ci yer, qonaq, 20.12.)
+NETHERLANDS Eerste Divisie |  | De Graafschap - Dordrecht
+   -> De Graafschap (11): yerler [1] Heracles (1-ci yer, ev, 18.12.)
+NETHERLANDS Eerste Divisie |  | Jong Utrecht - Waalwijk
+   -> Jong Utrecht (20): yerler [3] Venlo (3-ci yer, qonaq, 19.12.)
+NETHERLANDS Eerste Divisie |  | Roda - Den Bosch
+   -> Roda (5): yerler [2] NAC Breda (2-ci yer, qonaq, 18.12.)
+NORTHERN IRELAND NIFL Premiership |  | Bangor FC - Linfield
+   -> Bangor FC (11): yerler [2,-,-] Coleraine (2-ci yer, qonaq, 19.12.)
+OMAN Professional League |  | Oman Club - Sohar
+   -> Sohar (11): yerler [1,-] Al Nasr (1-ci yer, ev, 21.12.)
+POLAND Ekstraklasa |  | Wisla Plock - Rakow
+   -> Wisla Plock (14): yerler [2,-] Lech Poznan (2-ci yer, ev, 17.12.)
+SAUDI ARABIA Division 1 |  | Al Ula - Al Jeel
+   -> Al Ula (1): yerler [3,-,-] Al Wehda (3-ci yer, qonaq, 16.12.)
+SAUDI ARABIA Premier League Women |  | Al Ahli SC W - Al Taraji W
+   -> Al Taraji W (8): yerler [2] Al Qadisiya W (2-ci yer, ev, 11.02.)
+SCOTLAND SWPL 1 Women |  | Hearts W - Spartans W
+   -> Spartans W (6): yerler [2,-,-] Celtic W (2-ci yer, ev, 20.12.)
+SCOTLAND SWPL 1 Women |  | Montrose W - Hibernian W
+   -> Hibernian W (5): yerler [1,-,-] Rangers W (1-ci yer, ev, 20.12.)
+SEYCHELLES Premier League |  | Bel Air - Bazar Brothers
+   -> Bel Air (1): yerler [3,-,-] Foresters FC (3-ci yer, ev, 18.12.)
+SIERRA LEONE Premier League |  | Wilberforce Strikers - Ports Authority
+   -> Ports Authority (8): yerler [2,-,-] Bai Bureh Warriors (2-ci yer, ev, 18.12.)
+SOUTH AFRICA Motsepe Foundation Championship |  | Hungry Lions - Leicesterford City
+   -> Hungry Lions (8): yerler [2,-] Lerumo Lions (2-ci yer, ev, 16.12.)
+SUDAN Premier League |  | Al Shorta - Al Merrikh El Girba
+   -> Al Shorta (6): yerler [3] Hilal Alsahil (3-ci yer, ev, 29.12.)
+SUDAN Premier League |  | Al Shorta - Al Merrikh El Girba
+   -> Al Merrikh El Girba (5): yerler [2] Dabrosa Halfa (2-ci yer, qonaq, 28.12.)
+SWITZERLAND Challenge League |  | Etoile-Carouge - Stade Nyonnais
+   -> Stade Nyonnais (10): yerler [3] Yverdon (3-ci yer, ev, 18.12.)
+SWITZERLAND Challenge League |  | Lausanne Ouchy - Aarau
+   -> Aarau (7): yerler [2] Winterthur (2-ci yer, ev, 18.12.)
+SYRIA Premier League |  | Al Karamah - Al Taliya
+   -> Al Taliya (6): yerler [3,-,-] Al Ittihad Aleppo (3-ci yer, ev, 18.12.)
+SYRIA Premier League |  | Al Wahda - Al Shorta
+   -> Al Wahda (9): yerler [2,-,-] Homs Al Fidaa (2-ci yer, qonaq, 18.12.)
+TANZANIA Ligi Kuu Bara |  | Singida Black Stars - Young Africans
+   -> Young Africans (2): yerler [3] Azam (3-ci yer, qonaq, 30.12.)
+TURKEY 1. Lig |  | Antalyaspor - Manisa FK
+   -> Antalyaspor (9): yerler [3,-,-] Batman Petrolspor (3-ci yer, qonaq, 20.12.)
+UGANDA Premier League |  | Entebbe UPPC - Kitara
+   -> Kitara (6): yerler [2,-,-] NEC FC (2-ci yer, ev, 15.12.)
+
+Cemi 66 uygun. Fayl: top_reqib_2026-12-11.csv
+[diaq] oyun sayi: ilk=177, tabdan sonra=527, surusdurmeden sonra=527
+12.12.2026: 527 oyun tapildi
+145 liqa
+[1/145] ENGLAND Premier League ... [cedvel:20 komanda, fixtures:120, tarixli:37, url:/football/england/premier-league/] 0 uygun
+[2/145] FRANCE Ligue 1 ... [cedvel:18 komanda, fixtures:117, tarixli:39, url:/football/france/ligue-1/] 3 uygun
+[3/145] GERMANY Bundesliga ... [cedvel:18 komanda, fixtures:117, tarixli:36, url:/football/germany/bundesliga/] 2 uygun
+[4/145] ITALY Serie A ... [cedvel:20 komanda, fixtures:120, tarixli:37, url:/football/italy/serie-a/] 1 uygun
+[5/145] NETHERLANDS Eredivisie ... [cedvel:18 komanda, fixtures:117, tarixli:37, url:/football/netherlands/eredivisie/] 1 uygun
+[6/145] SPAIN LaLiga ... [cedvel:20 komanda, fixtures:118, tarixli:36, url:/football/spain/laliga/] 0 uygun
+[7/145] AFRICA CAF Confederation Cup ... [cedvel:16 komanda, fixtures:33, tarixli:30, url:/football/africa/caf-confederation-cup/] 0 uygun
+[8/145] ALBANIA Abissnet Superiore ... [cedvel:10 komanda, fixtures:15, tarixli:15, url:/football/albania/abissnet-superiore/] 2 uygun
+[9/145] ANDORRA Primera Divisió ... [cedvel:10 komanda, fixtures:80, tarixli:36, url:/football/andorra/primera-divisio/] 2 uygun
+[10/145] ANTIGUA & BARBUDA ABFA Premier League ... [cedvel:10 komanda, fixtures:11, tarixli:11, url:/football/antigua-barbuda/abfa-premier-league/] 1 uygun
+[11/145] ARMENIA Premier League ... [cedvel:12 komanda, fixtures:102, tarixli:37, url:/football/armenia/premier-league/] 2 uygun
+[12/145] ARUBA Division di Honor ... [cedvel:10 komanda, fixtures:10, tarixli:10, url:/football/aruba/division-di-honor/] 2 uygun
+[13/145] AUSTRALIA A-League ... [cedvel:12 komanda, fixtures:105, tarixli:39, url:/football/australia/a-league/] 2 uygun
+[14/145] AUSTRALIA A-League Women ... [cedvel:11 komanda, fixtures:81, tarixli:39, url:/football/australia/a-league-women/] 0 uygun
+[15/145] AUSTRIA Bundesliga ... [cedvel:12 komanda, fixtures:42, tarixli:38, url:/football/austria/bundesliga/] 0 uygun
+[16/145] AUSTRIA 2. Liga ... [cedvel:16 komanda, fixtures:112, tarixli:37, url:/football/austria/2-liga/] 0 uygun
+[17/145] BAHRAIN Premier League ... [cedvel:12 komanda, fixtures:12, tarixli:12, url:/football/bahrain/premier-league/] 1 uygun
+[18/145] BANGLADESH BFL ... [cedvel:13 komanda, fixtures:37, tarixli:35, url:/football/bangladesh/bfl/] 1 uygun
+[19/145] BELGIUM Jupiler Pro League ... [cedvel:18 komanda, fixtures:117, tarixli:36, url:/football/belgium/jupiler-pro-league/] 0 uygun
+[20/145] BELGIUM Challenger Pro League ... [cedvel:15 komanda, fixtures:113, tarixli:36, url:/football/belgium/challenger-pro-league/] 0 uygun
+[21/145] BENIN Ligue 1 ... [cedvel:18 komanda, fixtures:108, tarixli:37, url:/football/benin/ligue-1/] 2 uygun
+[22/145] BOLIVIA Division Profesional ... [cedvel:16 komanda, fixtures:8, tarixli:8, url:/football/bolivia/division-profesional/] 0 uygun
+[23/145] BOSNIA AND HERZEGOVINA WWIN Liga BiH ... [cedvel:10 komanda, fixtures:96, tarixli:36, url:/football/bosnia-and-herzegovina/wwin-liga-bih/] 1 uygun
+[24/145] BOTSWANA Premier League ... [cedvel:16 komanda, fixtures:107, tarixli:35, url:/football/botswana/premier-league/] 1 uygun
+[25/145] BULGARIA Bulgarian Cup ... cedvel yoxdur (kubok/turnir?) - kecildi
+[26/145] BURKINA FASO Premier League ... [cedvel:16 komanda, fixtures:104, tarixli:31, url:/football/burkina-faso/premier-league/] 2 uygun
+[27/145] CAMBODIA CPL ... [cedvel:11 komanda, fixtures:61, tarixli:36, url:/football/cambodia/cpl/] 1 uygun
+[28/145] CAMEROON Elite One ... [cedvel:14 komanda, fixtures:110, tarixli:36, url:/football/cameroon/elite-one/] 1 uygun
+[29/145] CHAD Ligue 1 ... [cedvel:12 komanda, fixtures:59, tarixli:36, url:/football/chad/ligue-1/] 1 uygun
+[30/145] CROATIA HNL ... [cedvel:10 komanda, fixtures:100, tarixli:36, url:/football/croatia/hnl/] 0 uygun
+[31/145] CYPRUS Cyprus League ... [cedvel:14 komanda, fixtures:91, tarixli:36, url:/football/cyprus/cyprus-league/] 0 uygun
+[32/145] CYPRUS Division 2 ... [cedvel:16 komanda, fixtures:40, tarixli:37, url:/football/cyprus/division-2/] 2 uygun
+[33/145] CZECH REPUBLIC Chance Liga ... [cedvel:16 komanda, fixtures:104, tarixli:39, url:/football/czech-republic/chance-liga/] 0 uygun
+[34/145] DENMARK Betano Pokalen ... cedvel yoxdur (kubok/turnir?) - kecildi
+[35/145] DENMARK A-Liga Women ... [cedvel:10 komanda, fixtures:7, tarixli:7, url:/football/denmark/a-liga-women/] 0 uygun
+[36/145] DR CONGO Ligue 1 ... [cedvel:26 komanda, fixtures:106, tarixli:28, url:/football/dr-congo/ligue-1/] 0 uygun
+[37/145] ECUADOR Liga Pro - Relegation Group ... [cedvel:6 komanda, fixtures:6, tarixli:6, url:/football/ecuador/liga-pro/] 0 uygun
+[38/145] ENGLAND Championship ... [cedvel:24 komanda, fixtures:111, tarixli:37, url:/football/england/championship/] 2 uygun
+[39/145] ENGLAND League One ... [cedvel:24 komanda, fixtures:110, tarixli:35, url:/football/england/league-one/] 3 uygun
+[40/145] ENGLAND League Two ... [cedvel:24 komanda, fixtures:121, tarixli:28, url:/football/england/league-two/] 3 uygun
+[41/145] ENGLAND FA Trophy ... cedvel yoxdur (kubok/turnir?) - kecildi
+[42/145] ENGLAND Premier League Cup ... [cedvel:40 komanda, fixtures:7, tarixli:7, url:/football/england/premier-league-cup/] 0 uygun
+[43/145] ENGLAND WSL ... [cedvel:14 komanda, fixtures:105, tarixli:36, url:/football/england/wsl/] 0 uygun
+[44/145] ETHIOPIA Premier League ... [cedvel:18 komanda, fixtures:112, tarixli:35, url:/football/ethiopia/premier-league/] 1 uygun
+[45/145] FRANCE Ligue 2 ... [cedvel:18 komanda, fixtures:117, tarixli:39, url:/football/france/ligue-2/] 1 uygun
+[46/145] FRANCE Ligue 3 ... [cedvel:18 komanda, fixtures:117, tarixli:37, url:/football/france/ligue-3/] 3 uygun
+[47/145] FRANCE Premiere Ligue Women ... [cedvel:12 komanda, fixtures:73, tarixli:35, url:/football/france/premiere-ligue-women/] 3 uygun
+[48/145] GABON Championnat D1 ... [cedvel:14 komanda, fixtures:112, tarixli:35, url:/football/gabon/championnat-d1/] 2 uygun
+[49/145] GEORGIA Georgian Cup ... cedvel yoxdur (kubok/turnir?) - kecildi
+[50/145] GERMANY 2. Bundesliga ... [cedvel:18 komanda, fixtures:117, tarixli:37, url:/football/germany/2-bundesliga/] 1 uygun
+[51/145] GERMANY 3. Liga ... [cedvel:20 komanda, fixtures:120, tarixli:31, url:/football/germany/3-liga/] 1 uygun
+[52/145] GERMANY Bundesliga Women ... [cedvel:14 komanda, fixtures:105, tarixli:36, url:/football/germany/bundesliga-women/] 1 uygun
+[53/145] GHANA Premier League ... [cedvel:18 komanda, fixtures:117, tarixli:36, url:/football/ghana/premier-league/] 0 uygun
+[54/145] GHANA Division One League ... [cedvel:48 komanda, fixtures:144, tarixli:38, url:/football/ghana/division-one-league/] 2 uygun
+[55/145] GIBRALTAR National League ... [cedvel:11 komanda, fixtures:45, tarixli:36, url:/football/gibraltar/national-league/] 0 uygun
+[56/145] GREECE Super League ... [cedvel:14 komanda, fixtures:93, tarixli:36, url:/football/greece/super-league/] 3 uygun
+[57/145] GREECE Super League 2 ... [cedvel:16 komanda, fixtures:112, tarixli:36, url:/football/greece/super-league-2/] 3 uygun
+[58/145] HONG KONG Premier League ... [cedvel:11 komanda, fixtures:65, tarixli:30, url:/football/hong-kong/premier-league/] 1 uygun
+[59/145] HUNGARY NB I. ... [cedvel:12 komanda, fixtures:102, tarixli:37, url:/football/hungary/nb-i/] 2 uygun
+[60/145] INDIA ISL ... [cedvel:13 komanda, fixtures:104, tarixli:40, url:/football/india/isl/] 0 uygun
+[61/145] INDIA I-League 3 - Promotion Group ... [cedvel:6 komanda, fixtures:9, tarixli:9, url:/football/india/i-league-3/] 3 uygun
+[62/145] INDIA IWL Women ... [cedvel:8 komanda, fixtures:36, tarixli:34, url:/football/india/iwl-women/] 1 uygun
+[63/145] INDONESIA Super League ... [cedvel:18 komanda, fixtures:104, tarixli:37, url:/football/indonesia/super-league/] 2 uygun
+[64/145] IRAN Persian Gulf Pro League ... [cedvel:18 komanda, fixtures:23, tarixli:23, url:/football/iran/persian-gulf-pro-league/] 1 uygun
+[65/145] IRAQ Stars League ... [cedvel:20 komanda, fixtures:120, tarixli:37, url:/football/iraq/stars-league/] 0 uygun
+[66/145] ISRAEL Ligat ha'Al ... [cedvel:14 komanda, fixtures:91, tarixli:36, url:/football/israel/ligat-ha-al/] 2 uygun
+[67/145] ITALY Serie B ... [cedvel:20 komanda, fixtures:115, tarixli:37, url:/football/italy/serie-b/] 0 uygun
+[68/145] ITALY Serie C - Group A ... [cedvel:20 komanda, fixtures:120, tarixli:37, url:/football/italy/serie-c-group-a/] 1 uygun
+[69/145] ITALY Serie C - Group B ... [cedvel:20 komanda, fixtures:120, tarixli:31, url:/football/italy/serie-c-group-b/] 1 uygun
+[70/145] ITALY Serie C - Group C ... [cedvel:20 komanda, fixtures:120, tarixli:36, url:/football/italy/serie-c-group-c/] 1 uygun
+[71/145] ITALY Primavera 1 ... [cedvel:20 komanda, fixtures:120, tarixli:30, url:/football/italy/primavera-1/] 1 uygun
+[72/145] ITALY Serie A Women ... [cedvel:12 komanda, fixtures:84, tarixli:37, url:/football/italy/serie-a-women/] 0 uygun
+[73/145] JAPAN J1 League ... [cedvel:20 komanda, fixtures:112, tarixli:36, url:/football/japan/j1-league/] 1 uygun
+[74/145] JAPAN J2 League ... [cedvel:20 komanda, fixtures:120, tarixli:37, url:/football/japan/j2-league/] 3 uygun
+[75/145] JORDAN Premier League ... [cedvel:10 komanda, fixtures:15, tarixli:15, url:/football/jordan/premier-league/] 1 uygun
+[76/145] KENYA Premier League ... [cedvel:18 komanda, fixtures:117, tarixli:36, url:/football/kenya/premier-league/] 0 uygun
+[77/145] KOSOVO Superliga ... [cedvel:10 komanda, fixtures:10, tarixli:10, url:/football/kosovo/superliga/] 1 uygun
+[78/145] KUWAIT Premier League ... [cedvel:12 komanda, fixtures:75, tarixli:36, url:/football/kuwait/premier-league/] 0 uygun
+[79/145] LAOS Lao League ... [cedvel:11 komanda, fixtures:10, tarixli:10, url:/football/laos/lao-league/] 1 uygun
+[80/145] LESOTHO Premier League ... [cedvel:16 komanda, fixtures:8, tarixli:8, url:/football/lesotho/premier-league/] 0 uygun
+[81/145] LIBYA Premier League ... [cedvel:28 komanda, fixtures:92, tarixli:39, url:/football/libya/premier-league/] 1 uygun
+[82/145] MALAWI Super League ... [cedvel:16 komanda, fixtures:64, tarixli:37, url:/football/malawi/super-league/] 1 uygun
+[83/145] MALAYSIA Super League ... [cedvel:12 komanda, fixtures:82, tarixli:34, url:/football/malaysia/super-league/] 0 uygun
+[84/145] MALTA Premier League - First stage - Top 6 ... [cedvel:6 komanda, fixtures:6, tarixli:6, url:/football/malta/premier-league/] 0 uygun
+[85/145] MARTINIQUE Trophee Gerard Janvion ... [cedvel:14 komanda, fixtures:113, tarixli:35, url:/football/martinique/trophee-gerard-janvion/] 3 uygun
+[86/145] MAURITIUS Super League ... [cedvel:10 komanda, fixtures:5, tarixli:5, url:/football/mauritius/super-league/] 0 uygun
+[87/145] MEXICO Liga MX Women - Apertura - Play Offs ... cedvel yoxdur (kubok/turnir?) - kecildi
+[88/145] MOROCCO Botola Pro ... [cedvel:16 komanda, fixtures:9, tarixli:9, url:/football/morocco/botola-pro/] 0 uygun
+[89/145] MYANMAR M League ... [cedvel:12 komanda, fixtures:13, tarixli:13, url:/football/myanmar/m-league/] 3 uygun
+[90/145] NETHERLANDS Tweede Divisie ... [cedvel:18 komanda, fixtures:113, tarixli:29, url:/football/netherlands/tweede-divisie/] 2 uygun
+[91/145] NETHERLANDS KNVB Beker Women ... cedvel yoxdur (kubok/turnir?) - kecildi
+[92/145] NORTH MACEDONIA 1. MFL ... [cedvel:10 komanda, fixtures:5, tarixli:5, url:/football/north-macedonia/1-mfl/] 0 uygun
+[93/145] NORTHERN IRELAND NIFL Premiership ... [cedvel:12 komanda, fixtures:85, tarixli:37, url:/football/northern-ireland/nifl-premiership/] 2 uygun
+[94/145] NORTHERN IRELAND NIFL Championship ... [cedvel:16 komanda, fixtures:90, tarixli:37, url:/football/northern-ireland/nifl-championship/] 2 uygun
+[95/145] OMAN Professional League ... [cedvel:14 komanda, fixtures:20, tarixli:20, url:/football/oman/professional-league/] 2 uygun
+[96/145] PARAGUAY Super Cup ... cedvel yoxdur (kubok/turnir?) - kecildi
+[97/145] POLAND Ekstraklasa ... [cedvel:18 komanda, fixtures:110, tarixli:37, url:/football/poland/ekstraklasa/] 1 uygun
+[98/145] POLAND Division 1 ... [cedvel:18 komanda, fixtures:117, tarixli:38, url:/football/poland/division-1/] 2 uygun
+[99/145] PORTUGAL Liga Portugal ... [cedvel:18 komanda, fixtures:118, tarixli:37, url:/football/portugal/liga-portugal/] 2 uygun
+[100/145] PORTUGAL Liga Portugal 2 ... [cedvel:18 komanda, fixtures:118, tarixli:27, url:/football/portugal/liga-portugal-2/] 1 uygun
+[101/145] PORTUGAL Liga 3 ... [cedvel:20 komanda, fixtures:69, tarixli:38, url:/football/portugal/liga-3/] 2 uygun
+[102/145] REPUBLIC OF THE CONGO Ligue 1 ... [cedvel:18 komanda, fixtures:69, tarixli:36, url:/football/republic-of-the-congo/ligue-1/] 1 uygun
+[103/145] ROMANIA Superliga ... [cedvel:16 komanda, fixtures:96, tarixli:30, url:/football/romania/superliga/] 0 uygun
+[104/145] ROMANIA Liga 2 ... [cedvel:22 komanda, fixtures:55, tarixli:38, url:/football/romania/liga-2/] 3 uygun
+[105/145] RWANDA Premier League ... [cedvel:18 komanda, fixtures:117, tarixli:36, url:/football/rwanda/premier-league/] 2 uygun
+[106/145] SAN MARINO Campionato Sammarinese ... [cedvel:16 komanda, fixtures:16, tarixli:16, url:/football/san-marino/campionato-sammarinese/] 2 uygun
+[107/145] SAUDI ARABIA Saudi Professional League ... [cedvel:18 komanda, fixtures:110, tarixli:36, url:/football/saudi-arabia/saudi-professional-league/] 1 uygun
+[108/145] SAUDI ARABIA Premier League Women ... [cedvel:8 komanda, fixtures:28, tarixli:28, url:/football/saudi-arabia/premier-league-women/] 1 uygun
+[109/145] SCOTLAND Premiership ... [cedvel:12 komanda, fixtures:97, tarixli:37, url:/football/scotland/premiership/] 1 uygun
+[110/145] SCOTLAND Championship ... [cedvel:10 komanda, fixtures:97, tarixli:36, url:/football/scotland/championship/] 3 uygun
+[111/145] SCOTLAND League One ... [cedvel:10 komanda, fixtures:96, tarixli:36, url:/football/scotland/league-one/] 4 uygun
+[112/145] SCOTLAND League Two ... [cedvel:10 komanda, fixtures:101, tarixli:36, url:/football/scotland/league-two/] 1 uygun
+[113/145] SCOTLAND SWPL 1 Women ... [cedvel:10 komanda, fixtures:30, tarixli:30, url:/football/scotland/swpl-1-women/] 0 uygun
+[114/145] SEYCHELLES Premier League ... [cedvel:10 komanda, fixtures:60, tarixli:36, url:/football/seychelles/premier-league/] 0 uygun
+[115/145] SIERRA LEONE Premier League ... [cedvel:16 komanda, fixtures:50, tarixli:32, url:/football/sierra-leone/premier-league/] 0 uygun
+[116/145] SLOVAKIA Nike liga ... [cedvel:12 komanda, fixtures:30, tarixli:30, url:/football/slovakia/nike-liga/] 2 uygun
+[117/145] SOUTH AFRICA Motsepe Foundation Championship ... [cedvel:16 komanda, fixtures:110, tarixli:36, url:/football/south-africa/motsepe-foundation-championship/] 2 uygun
+[118/145] SOUTH AFRICA Carling Knockout ... cedvel yoxdur (kubok/turnir?) - kecildi
+[119/145] SOUTH KOREA K League 1 - Relegation ... cedvel yoxdur (kubok/turnir?) - kecildi
+[120/145] SPAIN LaLiga2 ... [cedvel:22 komanda, fixtures:113, tarixli:38, url:/football/spain/laliga2/] 0 uygun
+[121/145] SPAIN Primera RFEF - Group 1 ... [cedvel:20 komanda, fixtures:120, tarixli:37, url:/football/spain/primera-rfef-group-1/] 3 uygun
+[122/145] SPAIN Primera RFEF - Group 2 ... [cedvel:20 komanda, fixtures:120, tarixli:37, url:/football/spain/primera-rfef-group-2/] 2 uygun
+[123/145] SPAIN Liga F Women ... [cedvel:16 komanda, fixtures:116, tarixli:35, url:/football/spain/liga-f-women/] 0 uygun
+[124/145] SUDAN Premier League ... [cedvel:33 komanda, fixtures:52, tarixli:38, url:/football/sudan/premier-league/] 1 uygun
+[125/145] SURINAME SML ... [cedvel:11 komanda, fixtures:2, tarixli:2, url:/football/suriname/sml/] 0 uygun
+[126/145] SWITZERLAND Super League ... [cedvel:12 komanda, fixtures:36, tarixli:36, url:/football/switzerland/super-league/] 1 uygun
+[127/145] SWITZERLAND Challenge League ... [cedvel:10 komanda, fixtures:10, tarixli:10, url:/football/switzerland/challenge-league/] 0 uygun
+[128/145] SYRIA Premier League ... [cedvel:14 komanda, fixtures:29, tarixli:29, url:/football/syria/premier-league/] 0 uygun
+[129/145] TAIWAN Mulan Football League Women ... [cedvel:8 komanda, fixtures:64, tarixli:34, url:/football/taiwan/mulan-football-league-women/] 3 uygun
+[130/145] TANZANIA Ligi Kuu Bara ... [cedvel:16 komanda, fixtures:105, tarixli:37, url:/football/tanzania/ligi-kuu-bara/] 2 uygun
+[131/145] THAILAND Thai League 1 ... [cedvel:16 komanda, fixtures:105, tarixli:35, url:/football/thailand/thai-league-1/] 1 uygun
+[132/145] TUNISIA Ligue Professionnelle 1 ... [cedvel:16 komanda, fixtures:38, tarixli:37, url:/football/tunisia/ligue-professionnelle-1/] 4 uygun
+[133/145] TURKEY Super Lig ... [cedvel:18 komanda, fixtures:117, tarixli:37, url:/football/turkey/super-lig/] 1 uygun
+[134/145] TURKEY 1. Lig ... [cedvel:20 komanda, fixtures:111, tarixli:36, url:/football/turkey/1-lig/] 0 uygun
+[135/145] UKRAINE Premier League ... [cedvel:16 komanda, fixtures:111, tarixli:30, url:/football/ukraine/premier-league/] 0 uygun
+[136/145] UNITED ARAB EMIRATES UAE League ... [cedvel:14 komanda, fixtures:55, tarixli:37, url:/football/united-arab-emirates/uae-league/] 1 uygun
+[137/145] USA USL Super League Women - Play Offs ... cedvel yoxdur (kubok/turnir?) - kecildi
+[138/145] VIETNAM V.League 1 ... [cedvel:14 komanda, fixtures:113, tarixli:35, url:/football/vietnam/v-league-1/] 3 uygun
+[139/145] WALES Cymru South ... [cedvel:16 komanda, fixtures:103, tarixli:35, url:/football/wales/cymru-south/] 2 uygun
+[140/145] WALES Cymru North ... [cedvel:16 komanda, fixtures:108, tarixli:39, url:/football/wales/cymru-north/] 0 uygun
+[141/145] WALES FAW Welsh Cup ... cedvel yoxdur (kubok/turnir?) - kecildi
+[142/145] WORLD Club Friendly ... cedvel yoxdur (kubok/turnir?) - kecildi
+[143/145] WORLD FIFA Women's Champions Cup ... cedvel yoxdur (kubok/turnir?) - kecildi
+[144/145] WORLD Friendly International Women ... cedvel yoxdur (kubok/turnir?) - kecildi
+[145/145] ZAMBIA Super League ... [cedvel:20 komanda, fixtures:69, tarixli:38, url:/football/zambia/super-league/] 6 uygun
+
+=== NETICE ===
+
+--- 3/3 top komanda ile ---
+SCOTLAND League One |  | Montrose - Airdrieonians
+   -> Airdrieonians (4): yerler [1,2,3] Ross County (1-ci yer, ev, 19.12.) | Hamilton (2-ci yer, qonaq, 26.12.) | East Kilbride (3-ci yer, ev, 02.01.)
+
+--- 2/3 top komanda ile ---
+ALBANIA Abissnet Superiore |  | Teuta - Dinamo City
+   -> Dinamo City (4): yerler [1,3] Egnatia (1-ci yer, qonaq, 20.12.) | KF Tirana (3-ci yer, ev, 24.12.)
+ARMENIA Premier League |  | Sardarapat - Shirak Gyumri
+   -> Shirak Gyumri (7): yerler [2,3] Pyunik Yerevan (2-ci yer, ev, 20.02.) | Ararat-Armenia (3-ci yer, qonaq, 27.02.)
+ENGLAND League One |  | Luton - Wigan
+   -> Wigan (18): yerler [3,2] Oxford Utd (3-ci yer, ev, 21.01.) | Huddersfield (2-ci yer, ev, 23.01.)
+FRANCE Premiere Ligue Women |  | Saint-Malo W - Lens W
+   -> Lens W (12): yerler [3,2,-] Paris FC W (3-ci yer, ev, 19.12.) | PSG W (2-ci yer, qonaq, 16.01.)
+ISRAEL Ligat ha'Al |  | Hap. Ramat Gan - Maccabi Haifa
+   -> Hap. Ramat Gan (11): yerler [3,2,-] H. Beer Sheva (3-ci yer, qonaq, 20.12.) | Hapoel Tel Aviv (2-ci yer, ev, 30.12.)
+ITALY Primavera 1 |  | Sassuolo U20 - AC Milan U20
+   -> AC Milan U20 (5): yerler [3,2] Parma U20 (3-ci yer, ev, 16.12.) | Inter U20 (2-ci yer, qonaq, 19.12.)
+JAPAN J1 League |  | Gamba Osaka - Verdy
+   -> Gamba Osaka (18): yerler [2,3] Kashiwa Reysol (2-ci yer, ev, 16.12.) | Machida (3-ci yer, ev, 19.12.)
+MARTINIQUE Trophee Gerard Janvion |  | Club Colonial - Club Peleen
+   -> Club Colonial (6): yerler [1,2,-] RC Saint Joseph (1-ci yer, qonaq, 19.12.) | Franciscain (2-ci yer, ev, 09.01.)
+OMAN Professional League |  | Al Shabab - Al Msnaa
+   -> Al Shabab (4): yerler [3,1,-] Saham (3-ci yer, ev, 21.12.) | Al Nasr (1-ci yer, ev, 03.01.)
+PORTUGAL Liga 3 |  | Atletico CP - Covilha
+   -> Atletico CP (2): yerler [3,1,-] Oliveirense (3-ci yer, qonaq, 20.12.) | Os Belenenses (1-ci yer, ev, 03.01.)
+PORTUGAL Liga 3 |  | Sao Joao Ver - Trofense
+   -> Sao Joao Ver (9): yerler [3,1,-] AD Marco 09 (3-ci yer, qonaq, 19.12.) | Paredes (1-ci yer, ev, 24.01.)
+SCOTLAND League One |  | Montrose - Airdrieonians
+   -> Montrose (5): yerler [3,1,-] East Kilbride (3-ci yer, ev, 19.12.) | Ross County (1-ci yer, qonaq, 23.12.)
+SLOVAKIA Nike liga |  | Trencin - Michalovce
+   -> Trencin (12): yerler [1,3,-] Dun. Streda (1-ci yer, qonaq, 06.02.) | Zilina (3-ci yer, ev, 13.02.)
+SPAIN Primera RFEF - Group 2 |  | Algeciras - Teruel
+   -> Teruel (19): yerler [3,1] FC Cartagena SAD (3-ci yer, ev, 20.12.) | Zaragoza (1-ci yer, ev, 28.02.)
+SUDAN Premier League |  | Al Merreikh Port Sudan - Al Mergheni
+   -> Al Mergheni (7): yerler [2,1] Dabrosa Halfa (2-ci yer, qonaq, 22.12.) | Al Gash Kassala (1-ci yer, ev, 28.12.)
+TAIWAN Mulan Football League Women |  | Taichung Blue W - Taichung Sakura W
+   -> Taichung Blue W (3): yerler [1,2,-] Kaohsiung W (1-ci yer, ev, 19.12.) | Hang Yuan W (2-ci yer, qonaq, 26.12.)
+TUNISIA Ligue Professionnelle 1 |  | Esperance Tunis - Zarzis
+   -> Esperance Tunis (4): yerler [3,1,-] Stade Tunisien (3-ci yer, qonaq, 13.12.) | Ben Guerdane (1-ci yer, qonaq, 19.12.)
+VIETNAM V.League 1 |  | Hong Linh Ha Tinh - Da Nang
+   -> Da Nang (11): yerler [2,3] Song Lam Nghe An (2-ci yer, qonaq, 16.12.) | Cong An Ha Noi (3-ci yer, ev, 21.12.)
+ZAMBIA Super League | 17:00 | Nkwazi - Mufulira
+   -> Nkwazi (7): yerler [3,1,-] Green Buffaloes (3-ci yer, ev, 19.12.) | Green Eagles (1-ci yer, qonaq, 23.12.)
+
+--- 1/3 top komanda ile ---
+ALBANIA Abissnet Superiore |  | AF Elbasani - Skenderbeu
+   -> AF Elbasani (5): yerler [2,-] Teuta (2-ci yer, ev, 19.12.)
+ANDORRA Primera Divisió |  | Esperanca - Penya
+   -> Penya (4): yerler [1,-,-] FC Santa Coloma (1-ci yer, ev, 17.01.)
+ANDORRA Primera Divisió |  | Sporting Escaldes - Atletic Escaldes
+   -> Sporting Escaldes (9): yerler [3,-,-] Esperanca (3-ci yer, qonaq, 17.01.)
+ANTIGUA & BARBUDA ABFA Premier League |  | Green City - Garden Stars
+   -> Garden Stars (2): yerler [1] Potters (1-ci yer, qonaq, 21.12.)
+ARMENIA Premier League |  | Urartu - BKMA
+   -> Urartu (5): yerler [1,-] Noah (1-ci yer, qonaq, 20.02.)
+ARUBA Division di Honor |  | La Fama - Caiquetio
+   -> La Fama (5): yerler [2] Sporting (2-ci yer, qonaq, 20.12.)
+ARUBA Division di Honor |  | La Fama - Caiquetio
+   -> Caiquetio (6): yerler [1] Britannia (1-ci yer, ev, 20.12.)
+AUSTRALIA A-League |  | Auckland FC - Sydney FC
+   -> Auckland FC (5): yerler [1,-,-] Wellington Phoenix (1-ci yer, qonaq, 19.12.)
+AUSTRALIA A-League |  | Central Coast Mariners - Brisbane Roar
+   -> Central Coast Mariners (10): yerler [3,-,-] Macarthur FC (3-ci yer, qonaq, 21.12.)
+BAHRAIN Premier League |  | Sitra - Manama Club
+   -> Sitra (5): yerler [1] Al Khalidiyah (1-ci yer, qonaq, 27.12.)
+BANGLADESH BFL |  | Fakirerpool YMC - Abahani Limited
+   -> Abahani Limited (8): yerler [3,-,-] Mohammedan (3-ci yer, ev, 19.12.)
+BENIN Ligue 1 |  | Ayema - Espoir
+   -> Ayema (11): yerler [2,-] ASPAC (2-ci yer, ev, 20.12.)
+BENIN Ligue 1 |  | Pantheres - Krake
+   -> Pantheres (13): yerler [3] Cavaliers (3-ci yer, qonaq, 20.12.)
+BOSNIA AND HERZEGOVINA WWIN Liga BiH |  | Siroki Brijeg - Velez Mostar
+   -> Velez Mostar (8): yerler [2,2,-] Borac Banja Luka (2-ci yer, ev, 20.12.) | Borac Banja Luka (2-ci yer, qonaq, 06.02.)
+BOTSWANA Premier League |  | Prisons XI Gaborone - Jwaneng Galaxy
+   -> Jwaneng Galaxy (2): yerler [3,-] Tonota (3-ci yer, ev, 19.12.)
+BURKINA FASO Premier League |  | ASF Dioulasso - Sporting Cascades
+   -> ASF Dioulasso (11): yerler [1,-] Rahimo (1-ci yer, qonaq, 20.12.)
+BURKINA FASO Premier League |  | US Comoe - Maya
+   -> Maya (12): yerler [2,-] Vitesse (2-ci yer, ev, 19.12.)
+CAMBODIA CPL |  | Life FC - Angkor Tiger
+   -> Angkor Tiger (5): yerler [3,-,-] Moi Kompong Dewa (3-ci yer, qonaq, 19.12.)
+CAMEROON Elite One |  | Gazelle - Bamenda
+   -> Gazelle (10): yerler [2,-,-] Aigle Royal (2-ci yer, ev, 17.12.)
+CHAD Ligue 1 |  | Espoir - Sante Abeche
+   -> Espoir (12): yerler [1,-,-] Aiglons (1-ci yer, qonaq, 19.12.)
+CYPRUS Division 2 |  | Iraklis Yerolakkou - PAEEK
+   -> PAEEK (1): yerler [3,-,-] Paralimni (3-ci yer, ev, 19.12.)
+CYPRUS Division 2 |  | Paralimni - Ermis
+   -> Paralimni (3): yerler [1,-,-] PAEEK (1-ci yer, qonaq, 19.12.)
+ENGLAND Championship |  | Bolton - Wrexham
+   -> Wrexham (9): yerler [1] Wolves (1-ci yer, qonaq, 30.01.)
+ENGLAND Championship |  | Sheffield Utd - Burnley
+   -> Sheffield Utd (13): yerler [3,-] West Brom (3-ci yer, qonaq, 19.12.)
+ENGLAND League One |  | Bradford City - AFC Wimbledon
+   -> AFC Wimbledon (17): yerler [3,-,-] Oxford Utd (3-ci yer, ev, 19.12.)
+ENGLAND League One |  | Doncaster - Bromley
+   -> Doncaster (20): yerler [3,-] Oxford Utd (3-ci yer, ev, 15.12.)
+ENGLAND League Two |  | Chesterfield - Grimsby
+   -> Grimsby (4): yerler [1] Barnet (1-ci yer, ev, 19.12.)
+ENGLAND League Two |  | Bristol Rovers - Accrington
+   -> Accrington (15): yerler [3,-] Chesterfield (3-ci yer, ev, 19.12.)
+ENGLAND League Two |  | Cheltenham - Crewe
+   -> Crewe (8): yerler [2] Salford (2-ci yer, ev, 18.12.)
+ETHIOPIA Premier League |  | Sheger Ketema - Fasil Kenema
+   -> Sheger Ketema (8): yerler [1,-,-] Bahir Dar Kenema (1-ci yer, ev, 20.12.)
+FRANCE Ligue 1 | 23:45 | Brest - Troyes
+   -> Brest (7): yerler [2] Marseille (2-ci yer, ev, 02.01.)
+FRANCE Ligue 1 | 23:45 | Le Havre - Le Mans
+   -> Le Havre (18): yerler [3,-] Paris FC (3-ci yer, qonaq, 03.01.)
+FRANCE Ligue 1 | 23:45 | Nice - Lens
+   -> Lens (11): yerler [1,-] PSG (1-ci yer, ev, 03.01.)
+FRANCE Ligue 2 |  | Metz - Reims
+   -> Metz (5): yerler [2] Nancy (2-ci yer, ev, 02.01.)
+FRANCE Ligue 3 |  | Bastia - Valenciennes
+   -> Bastia (13): yerler [1] La Roche (1-ci yer, qonaq, 16.01.)
+FRANCE Ligue 3 |  | Versailles - Concarneau
+   -> Versailles (4): yerler [3] Rouen (3-ci yer, qonaq, 16.01.)
+FRANCE Ligue 3 |  | Versailles - Concarneau
+   -> Concarneau (5): yerler [2,-] Amiens (2-ci yer, ev, 16.01.)
+FRANCE Premiere Ligue Women |  | Fleury 91 W - Le Havre W
+   -> Fleury 91 W (6): yerler [1,-,-] OL Lyonnes W (1-ci yer, qonaq, 20.12.)
+FRANCE Premiere Ligue Women |  | Montpellier W - Strasbourg W
+   -> Strasbourg W (7): yerler [2,-] PSG W (2-ci yer, ev, 19.12.)
+GABON Championnat D1 |  | Oyem AC - Lozo
+   -> Lozo (5): yerler [3,-] FC Libreville (3-ci yer, ev, 19.12.)
+GABON Championnat D1 |  | Vautour - CF Mounana
+   -> Vautour (9): yerler [2,-] Mangasport (2-ci yer, qonaq, 19.12.)
+GERMANY 2. Bundesliga |  | Holstein Kiel - Hannover
+   -> Hannover (9): yerler [3,-] Kaiserslautern (3-ci yer, ev, 20.12.)
+GERMANY 3. Liga |  | Mannheim - Regensburg
+   -> Mannheim (11): yerler [1,-] Viktoria Koln (1-ci yer, qonaq, 18.12.)
+GERMANY Bundesliga | 18:30 | FC Koln - RB Leipzig
+   -> RB Leipzig (5): yerler [1] Dortmund (1-ci yer, ev, 19.12.)
+GERMANY Bundesliga | 21:30 | B. Monchengladbach - Eintracht Frankfurt
+   -> Eintracht Frankfurt (7): yerler [3,-] Bayer Leverkusen (3-ci yer, qonaq, 19.12.)
+GERMANY Bundesliga Women |  | Hoffenheim W - Hamburger SV W
+   -> Hamburger SV W (12): yerler [1,-] Bayern Munich W (1-ci yer, ev, 20.12.)
+GHANA Division One League |  | Kalibi SC - Wa Power
+   -> Kalibi SC (7): yerler [2] Real Tamale (2-ci yer, qonaq, 23.01.)
+GHANA Division One League |  | Kalibi SC - Wa Power
+   -> Wa Power (8): yerler [1] Sankara Nationals (1-ci yer, ev, 23.01.)
+GREECE Super League |  | Kalamata - Panetolikos
+   -> Panetolikos (9): yerler [2] Olympiacos Piraeus (2-ci yer, qonaq, 20.12.)
+GREECE Super League |  | Iraklis 1908 - Aris
+   -> Iraklis 1908 (10): yerler [1,-] Panathinaikos (1-ci yer, qonaq, 20.12.)
+GREECE Super League |  | Iraklis 1908 - Aris
+   -> Aris (6): yerler [3] AEK Athens (3-ci yer, ev, 20.12.)
+GREECE Super League 2 |  | Asteras Tripolis B - Marko
+   -> Asteras Tripolis B (9): yerler [3,-] Panionios (3-ci yer, ev, 20.12.)
+GREECE Super League 2 |  | Panserraikos - Niki Volos
+   -> Panserraikos (4): yerler [1,-] Marko (1-ci yer, ev, 20.12.)
+GREECE Super League 2 |  | Panserraikos - Niki Volos
+   -> Niki Volos (7): yerler [2,-] Athens Kallithea (2-ci yer, ev, 19.12.)
+HONG KONG Premier League |  | North District - Eastern District
+   -> Eastern District (6): yerler [2,-] Lee Man Warriors (2-ci yer, ev, 02.01.)
+HUNGARY NB I. |  | Paks - Nyiregyhaza
+   -> Paks (7): yerler [2,-,-] Debrecen (2-ci yer, qonaq, 19.12.)
+HUNGARY NB I. |  | Vasas - Ujpest
+   -> Ujpest (5): yerler [1,-] Ferencvaros (1-ci yer, ev, 19.12.)
+INDIA I-League 3 - Promotion Group |  | CD Salgaocar - Garhwal Heroes
+   -> CD Salgaocar (2): yerler [1] Kickstart (1-ci yer, ev, 14.12.)
+INDIA I-League 3 - Promotion Group |  | Kickstart - Godavari
+   -> Kickstart (1): yerler [2] CD Salgaocar (2-ci yer, qonaq, 14.12.)
+INDIA I-League 3 - Promotion Group |  | Neroca FC - Nongkseh
+   -> Nongkseh (5): yerler [3] Godavari (3-ci yer, ev, 14.12.)
+INDIA IWL Women |  | Sethu W - Garhwal United W
+   -> Sethu W (1): yerler [2,-,-] Nita FA W (2-ci yer, qonaq, 18.12.)
+INDONESIA Super League |  | Madura United - Isenmulang Kalteng
+   -> Madura United (3): yerler [1] Persija Jakarta (1-ci yer, qonaq, 16.12.)
+INDONESIA Super League |  | Persija Jakarta - Bali United
+   -> Persija Jakarta (1): yerler [3,-] Madura United (3-ci yer, ev, 16.12.)
+IRAN Persian Gulf Pro League |  | Fajr Sepasi - Tractor
+   -> Fajr Sepasi (7): yerler [3,-] Esteghlal F.C. (3-ci yer, qonaq, 18.12.)
+ISRAEL Ligat ha'Al |  | Hap. Ramat Gan - Maccabi Haifa
+   -> Maccabi Haifa (6): yerler [1,-,-] Maccabi Tel Aviv (1-ci yer, ev, 21.12.)
+ITALY Serie A | 21:00 | Lecce - Sassuolo
+   -> Lecce (15): yerler [3,-,-] Inter (3-ci yer, ev, 18.12.)
+ITALY Serie C - Group A |  | Lumezzane - Treviso
+   -> Lumezzane (15): yerler [1,-,-] Brescia (1-ci yer, qonaq, 20.12.)
+ITALY Serie C - Group B |  | Atalanta U23 - Pianese
+   -> Pianese (15): yerler [1,-,-] Spezia (1-ci yer, ev, 19.12.)
+ITALY Serie C - Group C |  | Picerno - Casertana
+   -> Picerno (5): yerler [3,-] Monopoli (3-ci yer, qonaq, 18.12.)
+JAPAN J2 League |  | Oita Trinita - Tegevajaro Miyazaki
+   -> Oita Trinita (14): yerler [2,-] Vegalta Sendai (2-ci yer, ev, 20.02.)
+JAPAN J2 League |  | Sagan Tosu - Yokohama FC
+   -> Sagan Tosu (8): yerler [1] Albirex Niigata (1-ci yer, ev, 20.02.)
+JAPAN J2 League |  | Iwaki - Tokushima
+   -> Tokushima (12): yerler [3] Toyama (3-ci yer, ev, 20.02.)
+JORDAN Premier League |  | Shabab Al Ordon - Al Jazeera Amman
+   -> Shabab Al Ordon (10): yerler [2,-] Al Hussein (2-ci yer, qonaq, 23.12.)
+KOSOVO Superliga |  | FC Ballkani - KF Llapi
+   -> FC Ballkani (6): yerler [3] Drita (3-ci yer, qonaq, 20.12.)
+LAOS Lao League |  | Oudomxay Entremets - BIS
+   -> Oudomxay Entremets (11): yerler [2] Salavan United (2-ci yer, qonaq, 17.12.)
+LIBYA Premier League |  | Al Bashaer - Al Majd
+   -> Al Bashaer (10): yerler [3,-] Al Ittihad (3-ci yer, qonaq, 17.12.)
+MALAWI Super League |  | MAFCO - Karonga United
+   -> MAFCO (12): yerler [3,-,-] Mighty Wanderers (3-ci yer, ev, 20.12.)
+MARTINIQUE Trophee Gerard Janvion |  | Golden Star - Morne des Esses
+   -> Morne des Esses (9): yerler [2,-] Franciscain (2-ci yer, ev, 19.12.)
+MARTINIQUE Trophee Gerard Janvion |  | Assaut - RC Lorrain
+   -> RC Lorrain (12): yerler [3,-] Golden Lion (3-ci yer, ev, 19.12.)
+MYANMAR M League |  | Yadanarbon - Sagaing Utd
+   -> Yadanarbon (5): yerler [3] Yangon Utd (3-ci yer, ev, 20.12.)
+MYANMAR M League |  | Thitsar Arman - Chinland
+   -> Thitsar Arman (10): yerler [1] Yangon City (1-ci yer, ev, 19.12.)
+MYANMAR M League |  | Thitsar Arman - Chinland
+   -> Chinland (11): yerler [2] Shan Utd (2-ci yer, ev, 21.12.)
+NETHERLANDS Eredivisie | 21:45 | Heerenveen - G.A. Eagles
+   -> G.A. Eagles (8): yerler [2] Ajax (2-ci yer, ev, 20.12.)
+NETHERLANDS Tweede Divisie |  | Rijnsburgse Boys - Barendrecht
+   -> Barendrecht (9): yerler [3] Hardenberg (3-ci yer, qonaq, 09.01.)
+NETHERLANDS Tweede Divisie |  | RKAV Volendam - Katwijk
+   -> Katwijk (15): yerler [3,-] Hardenberg (3-ci yer, qonaq, 19.12.)
+NORTHERN IRELAND NIFL Championship |  | Queens Univ. - Ards
+   -> Ards (12): yerler [3,-] Annagh (3-ci yer, ev, 19.12.)
+NORTHERN IRELAND NIFL Championship |  | Strabane Athletic - Glenavon
+   -> Strabane Athletic (15): yerler [2,-,-] Newington (2-ci yer, qonaq, 18.12.)
+NORTHERN IRELAND NIFL Premiership |  | Ballymena - Limavady
+   -> Limavady (10): yerler [3,-,-] Larne (3-ci yer, ev, 19.12.)
+NORTHERN IRELAND NIFL Premiership |  | Cliftonville - Coleraine
+   -> Cliftonville (4): yerler [1,-,-] Linfield (1-ci yer, qonaq, 19.12.)
+OMAN Professional League |  | Sur Club - Ibri
+   -> Ibri (12): yerler [2,-] Al Nahda (2-ci yer, ev, 21.12.)
+POLAND Division 1 |  | Ruch Chorzow - Termalica B-B.
+   -> Ruch Chorzow (11): yerler [3] Legnica (3-ci yer, qonaq, 06.02.)
+POLAND Division 1 |  | Warta Poznan - Polonia Bytom
+   -> Polonia Bytom (8): yerler [2] LKS Lodz (2-ci yer, ev, 06.02.)
+POLAND Ekstraklasa |  | Wieczysta Krakow - Radomiak Radom
+   -> Wieczysta Krakow (18): yerler [2] Lech Poznan (2-ci yer, qonaq, 31.01.)
+PORTUGAL Liga Portugal |  | Estoril - Santa Clara
+   -> Estoril (18): yerler [3] Sporting CP (3-ci yer, qonaq, 23.12.)
+PORTUGAL Liga Portugal |  | Maritimo - Rio Ave
+   -> Rio Ave (16): yerler [2] Benfica (2-ci yer, ev, 21.12.)
+PORTUGAL Liga Portugal 2 |  | Lusitania FC - Tondela
+   -> Tondela (6): yerler [3] Benfica B (3-ci yer, ev, 24.12.)
+REPUBLIC OF THE CONGO Ligue 1 |  | JS Talangai - Etoile du Congo
+   -> Etoile du Congo (7): yerler [1,-,-] Otoho d'Oyo (1-ci yer, qonaq, 18.12.)
+ROMANIA Liga 2 |  | CSM Satu Mare - Stefanesti
+   -> CSM Satu Mare (19): yerler [3] Popesti Leordeni (3-ci yer, qonaq, 27.02.)
+ROMANIA Liga 2 |  | Metaloglobus Bucharest - Gloria Bistrita
+   -> Metaloglobus Bucharest (12): yerler [2] Politehnica Timisoara (2-ci yer, qonaq, 27.02.)
+ROMANIA Liga 2 |  | Metalul Buzau - CSM Resita
+   -> CSM Resita (6): yerler [1] Chindia Targoviste (1-ci yer, ev, 27.02.)
+RWANDA Premier League |  | Al Hilal Omdurman - Al Merreikh
+   -> Al Merreikh (2): yerler [1] Rayon Sport (1-ci yer, qonaq, 15.12.)
+RWANDA Premier League |  | Kigali FC - Rayon Sport
+   -> Rayon Sport (1): yerler [2] Al Merreikh (2-ci yer, ev, 15.12.)
+SAN MARINO Campionato Sammarinese |  | Domagnano - Cosmos
+   -> Domagnano (8): yerler [1] Folgore (1-ci yer, qonaq, 20.12.)
+SAN MARINO Campionato Sammarinese |  | Domagnano - Cosmos
+   -> Cosmos (6): yerler [3] Tre Fiori (3-ci yer, ev, 19.12.)
+SAUDI ARABIA Premier League Women |  | Al Ittihad W - Al Hilal W
+   -> Al Ittihad W (3): yerler [1] Al Nassr W (1-ci yer, qonaq, 12.02.)
+SAUDI ARABIA Saudi Professional League |  | Al Ettifaq - Al Hazem
+   -> Al Hazem (13): yerler [3,-] Al Qadsiah (3-ci yer, ev, 15.12.)
+SCOTLAND Championship |  | Ayr - Livingston
+   -> Ayr (8): yerler [1,-,-] Partick Thistle (1-ci yer, qonaq, 19.12.)
+SCOTLAND Championship |  | Ayr - Livingston
+   -> Livingston (2): yerler [3,-,-] Dunfermline (3-ci yer, ev, 19.12.)
+SCOTLAND Championship |  | Raith - Morton
+   -> Morton (9): yerler [3,-,-] Dunfermline (3-ci yer, qonaq, 15.12.)
+SCOTLAND League One |  | Alloa - Ross County
+   -> Alloa (10): yerler [2,-,-] Hamilton (2-ci yer, qonaq, 19.12.)
+SCOTLAND League One |  | Cove Rangers - Queen of South
+   -> Cove Rangers (6): yerler [3,-,-] East Kilbride (3-ci yer, ev, 15.12.)
+SCOTLAND League Two |  | Dumbarton - Kelty Hearts
+   -> Kelty Hearts (4): yerler [2,-,-] Clyde (2-ci yer, ev, 19.12.)
+SCOTLAND Premiership |  | Falkirk - Aberdeen
+   -> Aberdeen (9): yerler [2,-,-] Celtic (2-ci yer, ev, 20.12.)
+SLOVAKIA Nike liga |  | Podbrezova - Zilina
+   -> Zilina (3): yerler [2,-,-] Slovan Bratislava (2-ci yer, ev, 06.02.)
+SOUTH AFRICA Motsepe Foundation Championship |  | Magesi - Hope FC
+   -> Magesi (6): yerler [1] Real Native (1-ci yer, ev, 15.12.)
+SOUTH AFRICA Motsepe Foundation Championship |  | Venda - NWU Mafikeng
+   -> Venda (16): yerler [3,-] Hope FC (3-ci yer, ev, 15.12.)
+SPAIN Primera RFEF - Group 1 |  | Zamora - Barakaldo
+   -> Barakaldo (11): yerler [1,-,-] Lugo (1-ci yer, qonaq, 20.12.)
+SPAIN Primera RFEF - Group 1 |  | R. Union - Pontevedra
+   -> R. Union (10): yerler [2] UD Logrones (2-ci yer, qonaq, 18.12.)
+SPAIN Primera RFEF - Group 1 |  | Unionistas - Ponferradina
+   -> Ponferradina (7): yerler [3] Ath Bilbao B (3-ci yer, ev, 19.12.)
+SPAIN Primera RFEF - Group 2 |  | Sant Andreu - Alcorcon
+   -> Sant Andreu (8): yerler [2] Villarreal B (2-ci yer, qonaq, 20.12.)
+SWITZERLAND Super League |  | St. Gallen - Vaduz
+   -> Vaduz (11): yerler [1,-,-] Lugano (1-ci yer, ev, 20.12.)
+TAIWAN Mulan Football League Women |  | Taichung Blue W - Taichung Sakura W
+   -> Taichung Sakura W (5): yerler [2,-,-] Hang Yuan W (2-ci yer, ev, 19.12.)
+TAIWAN Mulan Football League Women |  | Kaohsiung W - AC Taipei W
+   -> Kaohsiung W (1): yerler [3,-,-] Taichung Blue W (3-ci yer, qonaq, 19.12.)
+TANZANIA Ligi Kuu Bara |  | Fountain Gate - Polisi Tanzania
+   -> Polisi Tanzania (11): yerler [1,-] Simba (1-ci yer, ev, 31.12.)
+TANZANIA Ligi Kuu Bara |  | Azam - Dodoma Jiji
+   -> Azam (3): yerler [2,-] Young Africans (2-ci yer, ev, 30.12.)
+THAILAND Thai League 1 |  | Lamphun Warrior - Prachuap
+   -> Lamphun Warrior (9): yerler [3,-] Buriram (3-ci yer, qonaq, 20.12.)
+TUNISIA Ligue Professionnelle 1 |  | Club Africain - JS Omrane
+   -> JS Omrane (10): yerler [3,-,-] Stade Tunisien (3-ci yer, qonaq, 19.12.)
+TUNISIA Ligue Professionnelle 1 |  | JS Omrane - Hamam-Sousse
+   -> JS Omrane (10): yerler [3,-,-] Stade Tunisien (3-ci yer, qonaq, 19.12.)
+TUNISIA Ligue Professionnelle 1 |  | Olympique Beja - CS Sfaxien
+   -> Olympique Beja (15): yerler [2,-,-] Monastir (2-ci yer, qonaq, 19.12.)
+TURKEY Super Lig |  | Alanyaspor - Samsunspor
+   -> Alanyaspor (15): yerler [1,-] Galatasaray (1-ci yer, qonaq, 19.12.)
+UNITED ARAB EMIRATES UAE League |  | Al Ain - Hatta
+   -> Al Ain (5): yerler [3,-,-] Al Sharjah (3-ci yer, qonaq, 24.12.)
+VIETNAM V.League 1 |  | Hai Phong - Bac Ninh
+   -> Hai Phong (8): yerler [3,-] Cong An Ha Noi (3-ci yer, qonaq, 17.12.)
+VIETNAM V.League 1 |  | Truong Tuoi Dong Nai - Phu Dong Ninh Binh
+   -> Truong Tuoi Dong Nai (14): yerler [2] Song Lam Nghe An (2-ci yer, ev, 20.12.)
+WALES Cymru South |  | Cardiff Draconians - Pontardawe
+   -> Pontardawe (9): yerler [1,-,-] Aberystwyth (1-ci yer, ev, 19.12.)
+WALES Cymru South |  | Ynyshir Albions - Aberystwyth
+   -> Ynyshir Albions (7): yerler [3,-] Pontypridd (3-ci yer, qonaq, 18.12.)
+ZAMBIA Super League | 16:00 | Power Dynamos - Kansanshi
+   -> Kansanshi (6): yerler [2,-,-] Konkola (2-ci yer, qonaq, 19.12.)
+ZAMBIA Super League | 17:00 | Nkwazi - Mufulira
+   -> Mufulira (10): yerler [2,-] ZESCO (2-ci yer, ev, 19.12.)
+ZAMBIA Super League | 17:00 | Trident - Nchanga Rangers
+   -> Trident (8): yerler [3,-,-] Power Dynamos (3-ci yer, ev, 19.12.)
+ZAMBIA Super League | 17:00 | Trident - Nchanga Rangers
+   -> Nchanga Rangers (7): yerler [1,-,-] Nkana (1-ci yer, ev, 19.12.)
+ZAMBIA Super League | 17:00 | ZESCO - Roan United
+   -> Roan United (6): yerler [1,-,-] Green Eagles (1-ci yer, ev, 19.12.)
+
+Cemi 160 uygun. Fayl: top_reqib_2026-12-12.csv
