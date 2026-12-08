@@ -1,0 +1,47 @@
+name: sabah-top-reqib
+
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      PYTHONUTF8: "1"
+      PYTHONIOENCODING: "utf-8"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Playwright qurasdir
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+
+      - name: Skripti isletmek
+        run: |
+          for d in 0 1 2 3; do
+            python -u sabah_top_reqib.py --days $d --top 3 --next 3 2>&1 | tee -a log.txt
+          done
+
+      - name: Neticeni repoya yaz
+        if: always()
+        run: |
+          python make_json.py
+          mkdir -p results
+          mv top_reqib_*.csv results/ || true
+          mv log.txt results/ || true
+          git config user.name "bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add results docs
+          git diff --cached --quiet || git commit -m "results"
+          git push || true
