@@ -76,6 +76,32 @@ def settle(page, max_rounds=12):
     page.evaluate("window.scrollTo(0, 0)")
 
 
+def expand_collapsed(page, max_rounds=4):
+    """Bagli liqalarda 'Display matches (N)' duymesini bir defe bas ki oyunlar acilsin."""
+    js = """
+    () => {
+      let n = 0;
+      document.querySelectorAll('button, a, span, div, p').forEach(el => {
+        if (el.childElementCount === 0 && /^\\s*display\\s+matches/i.test(el.textContent || '')) {
+          if (el.dataset.dmClicked) return;
+          el.dataset.dmClicked = '1';
+          el.click();
+          n++;
+        }
+      });
+      return n;
+    }
+    """
+    total = 0
+    for _ in range(max_rounds):
+        n = page.evaluate(js)
+        total += n
+        if n == 0:
+            break
+        page.wait_for_timeout(1500)
+    return total
+
+
 # ------------------------------------------------------------------
 def get_day_matches(page, days_ahead):
     """Ana sehifeden secilen gunun butun oyunlarini liqa ile birlikde cekir."""
@@ -106,17 +132,21 @@ def get_day_matches(page, days_ahead):
         page.locator("button[data-day-picker-arrow='next']").click()
         page.wait_for_timeout(2500)
         page.wait_for_selector(SEL["match"], timeout=30000)
+    opened = expand_collapsed(page)
     c1 = page.locator(SEL["match"]).count()
     settle(page)
+    opened += expand_collapsed(page)
+    settle(page, 4)
     c2 = page.locator(SEL["match"]).count()
-    print(f"[diaq] oyun sayi: ilk={c0}, tabdan sonra={c1}, surusdurmeden sonra={c2}")
+    print(f"[diaq] oyun sayi: ilk={c0}, acmadan sonra={c1}, sonda={c2}, acilan bagli liqa={opened}")
 
     js = """
     (sel) => {
       const out = [];
       const seen = new Set();
-      let league = null, nHeaders = 0, nNoLink = 0;
+      let league = null, curInfo = null, nHeaders = 0, nNoLink = 0;
       const noLinkNames = [];
+      const infos = [];
       const pickLink = (el) => {
         const as = el.querySelectorAll("a[href^='/football/']");
         for (const a of as) {
@@ -136,6 +166,8 @@ def get_day_matches(page, days_ahead):
           let name = ((cat ? cat.textContent : '') + ' ' + (nm ? nm.textContent : '')).trim();
           if (!name) name = (a ? a.textContent : n.textContent).trim().slice(0, 60);
           league = { url: a ? a.getAttribute('href') : null, name: name };
+          curInfo = { name: name, url: league.url, count: 0 };
+          infos.push(curInfo);
           if (!league.url) { nNoLink++; if (noLinkNames.length < 15) noLinkNames.push(name); }
         } else if (league) {
           const h = n.querySelector(sel.home), w = n.querySelector(sel.away),
@@ -144,6 +176,7 @@ def get_day_matches(page, days_ahead):
             const key = (n.id || '') + '|' + h.textContent.trim() + '|' + w.textContent.trim();
             if (!seen.has(key)) {
               seen.add(key);
+              if (curInfo) curInfo.count++;
               out.push({
                 league_url: league.url, league: league.name,
                 home: h.textContent.trim(), away: w.textContent.trim(),
@@ -153,13 +186,15 @@ def get_day_matches(page, days_ahead):
           }
         }
       });
-      return { matches: out, headers: nHeaders, nolink: nNoLink, nolink_names: noLinkNames };
+      return { matches: out, headers: nHeaders, nolink: nNoLink, nolink_names: noLinkNames, infos: infos };
     }
     """
     res = page.evaluate(js, SEL)
     print(f"[diaq] liqa basliqlari: {res['headers']}, linki tapilmayan: {res['nolink']}, oyun: {len(res['matches'])}")
     if res["nolink_names"]:
         print("[diaq] linki tapilmayan liqalar:", res["nolink_names"])
+    for k, inf in enumerate(res["infos"], 1):
+        print(f"[diaq] B{k}: {inf['name']} | {inf['url']} | oyun:{inf['count']}")
     return res["matches"]
 
 
@@ -199,6 +234,7 @@ def get_fixtures(page, league_url):
               const h = n.querySelector(sel.home), w = n.querySelector(sel.away),
                     t = n.querySelector(sel.time);
               return h && w ? {home: h.textContent.trim(), away: w.textContent.trim(),
+                               raw: n.textContent.trim().replace(/\\s+/g, ' ').slice(0, 90),
                                time: (t && t.textContent.trim()) || ((n.textContent.match(/[0-9]{1,2}[.][0-9]{1,2}[.]/) || [''])[0])} : null;
            }).filter(Boolean)""",
         SEL,
@@ -265,7 +301,8 @@ def analyse(day_matches, standings, fixtures, target_date, top_n, next_n, min_hi
                     "oyun": f"{m['home']} - {m['away']}",
                     "komanda": team,
                     "komandanin_yeri": standings.get(norm(team), ""),
-                    "uygunluq": f"{count}/{next_n}",
+                    "tarix": target_date.strftime("%Y-%m-%d"),
+                    "uygunluq": f"{count} / {next_n}",
                     "say": count,
                     "novbeti_oyunlarin_yeri": ",".join(seq),
                     "novbeti_top_reqib": " | ".join(tops),
@@ -312,6 +349,7 @@ def main():
                 dropped += 1
         print(f"{len(leagues)} liqa (linki olmadigi ucun atilan oyun: {dropped})")
 
+        undated_shown = 0
         for i, (lurl, ms) in enumerate(leagues.items(), 1):
             name = ms[0]["league"]
             print(f"[{i}/{len(leagues)}] {name}", end=" ... ")
@@ -323,6 +361,10 @@ def main():
                 fixtures = get_fixtures(page, lurl)
                 dated = sum(1 for f in fixtures if parse_dm(f["time"]))
                 print(f"[cedvel:{len(standings)} komanda, fixtures:{len(fixtures)}, tarixli:{dated}, url:{lurl}]", end=" ")
+                if dated < len(fixtures) and undated_shown < 4:
+                    undated_shown += 1
+                    smp = [f.get("raw", "") for f in fixtures if not parse_dm(f["time"])][:3]
+                    print(f"\n   [diaq] tarixsiz numune: {smp}\n   ", end="")
                 hits = analyse(ms, standings, fixtures, target, args.top, args.next, args.min_hits, args.gap)
                 all_hits += hits
                 print(f"{len(hits)} uygun")
@@ -337,7 +379,7 @@ def main():
     with open(fn, "w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(
             f,
-            fieldnames=["uygunluq", "liqa", "vaxt", "oyun", "komanda", "komandanin_yeri",
+            fieldnames=["tarix", "uygunluq", "liqa", "vaxt", "oyun", "komanda", "komandanin_yeri",
                         "novbeti_oyunlarin_yeri", "novbeti_top_reqib", "detal"],
             extrasaction="ignore",
         )
@@ -349,8 +391,8 @@ def main():
     for h in all_hits:
         if h["uygunluq"] != last:
             last = h["uygunluq"]
-            print(f"\n--- {last} top komanda ile ---")
-        print(f"{h['liqa']} | {h['vaxt']} | {h['oyun']}\n   -> {h['komanda']} "
+            print(f"\n--- {last} top komanda ile ({target:%Y-%m-%d}) ---")
+        print(f"{h['tarix']} | {h['liqa']} | {h['vaxt']} | {h['oyun']}\n   -> {h['komanda']} "
               f"({h['komandanin_yeri']}): yerler [{h['novbeti_oyunlarin_yeri']}] {h['novbeti_top_reqib']}")
     print(f"\nCemi {len(all_hits)} uygun. Fayl: {fn}")
 
