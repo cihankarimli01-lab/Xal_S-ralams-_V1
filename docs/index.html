@@ -51,24 +51,29 @@ function cell(d){
   return '<td class="c '+cl+'"><span class="r">'+(ok?r:"&ndash;")+'</span><span class="o">'+esc(d.opp)+'</span><span class="o">'+esc(d.ha)+(d.date?" &middot; "+esc(d.date):"")+'</span></td>';
 }
 function draw(){
-  chips($("dates"),D.slice(-14).map(function(d){return [d,d.slice(8)+"."+d.slice(5,7)]}),cur,function(d){cur=d;load()});
+  chips($("dates"),[["ALL","B&uuml;t&uuml;n g&uuml;nl&#601;r"]].concat(D.slice(-14).map(function(d){return [d,d.slice(8)+"."+d.slice(5,7)]})),cur,function(d){cur=d;load()});
   chips($("tiers"),[["","Ham&#305;s&#305;"],["3","3/3"],["2","2/3"],["1","1/3"]],tier,function(t){tier=t;draw()});
   var q=$("q").value.toLowerCase();
   var r=rows.filter(function(x){return (!tier||x.uygunluq.charAt(0)===tier)&&(x.komanda+" "+x.liqa+" "+x.oyun).toLowerCase().indexOf(q)>-1});
-  r.sort(function(a,b){return (b.uygunluq.charAt(0)-a.uygunluq.charAt(0))||a.liqa.localeCompare(b.liqa)||String(a.vaxt).localeCompare(String(b.vaxt))});
+  r.sort(function(a,b){return (cur==='ALL'?String(a.tarix).localeCompare(String(b.tarix)):0)||(b.uygunluq.charAt(0)-a.uygunluq.charAt(0))||a.liqa.localeCompare(b.liqa)||String(a.vaxt).localeCompare(String(b.vaxt))});
   var h="",last="";
   r.forEach(function(x){
-    if(x.liqa!==last){last=x.liqa;h+='<tr class="lg"><td colspan="6">'+esc(x.liqa)+'</td></tr>'}
+    var gk=(cur==='ALL'?x.tarix+' | ':'')+x.liqa;if(gk!==last){last=gk;h+='<tr class="lg"><td colspan="6">'+(cur==='ALL'?esc(x.tarix.slice(8)+'.'+x.tarix.slice(5,7))+' &middot; ':'')+esc(x.liqa)+'</td></tr>'}
     var n=x.uygunluq.charAt(0),dt=x.detal||[];
     h+='<tr><td><span class="badge b'+n+'">'+esc(x.uygunluq)+'</span></td>'
      +'<td class="tm"><b>'+esc(x.komanda)+'</b><span>'+(x.komandanin_yeri?esc(x.komandanin_yeri)+'-ci yer':'')+'</span></td>'
-     +'<td class="gm">'+esc(x.oyun)+(x.vaxt?'<br>'+esc(x.vaxt):'')+'</td>'
+     +'<td class="gm">'+esc(x.oyun)+'<br>'+(x.tarix?'<b>'+esc(x.tarix.slice(8)+'.'+x.tarix.slice(5,7))+'</b> ':'')+esc(x.vaxt||'')+'</td>'
      +cell(dt[0])+cell(dt[1])+cell(dt[2])+'</tr>';
   });
   $("out").innerHTML=h||'<tr><td colspan="6" class="empty">N&#601;tic&#601; yoxdur</td></tr>';
-  $("info").textContent=r.length+" n\u0259tic\u0259"+(cur?" \u00b7 "+cur:"");
+  $("info").textContent=r.length+" n\u0259tic\u0259"+(cur&&cur!=="ALL"?" \u00b7 "+cur:"");
 }
 function load(){
+  if(cur==="ALL"){
+    Promise.all(D.slice(-4).map(function(d){return fetch("data/"+d+".json").then(function(r){return r.json()}).catch(function(){return []})}))
+      .then(function(a){rows=[].concat.apply([],a);draw()});
+    return;
+  }
   fetch("data/"+cur+".json").then(function(r){return r.json()}).then(function(j){rows=j;draw()}).catch(function(){rows=[];draw()});
 }
 fetch("data/index.json").then(function(r){return r.json()}).then(function(a){
