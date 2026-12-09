@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """
-Flashscore: sabahki oyunlarda komandanin ilk novbeti oyunlardan ARDICIL liqanin ilk 3 yeri
-ile oynamasini tapir -> CSV + ekran
+Flashscore: sabahki oyunlarda komandanin novbeti oyunlarinda liqanin ilk 3 yeri ile
+oynamasini tapir -> CSV + ekran
 
 Isletmek:
     python sabah_top_reqib.py --days 0 --top 3 --next 3
 """
 import argparse
 import csv
+import json
 import re
 import sys
 from datetime import datetime, timedelta
@@ -113,19 +114,29 @@ def get_day_matches(page, days_ahead):
     js = """
     (sel) => {
       const out = [];
-      const root = document.body;
       const seen = new Set();
-      let league = null;
-      const nodes = root.querySelectorAll(sel.league_header + ', ' + sel.match);
+      let league = null, nHeaders = 0, nNoLink = 0;
+      const noLinkNames = [];
+      const pickLink = (el) => {
+        const as = el.querySelectorAll("a[href^='/football/']");
+        for (const a of as) {
+          const segs = a.getAttribute('href').split('/').filter(Boolean);
+          if (segs.length >= 3) return a;
+        }
+        const old = el.querySelector(sel.league_link);
+        return old;
+      };
+      const nodes = document.body.querySelectorAll(sel.league_header + ', ' + sel.match);
       nodes.forEach(n => {
         if (n.matches(sel.league_header)) {
-          const a = n.querySelector(sel.league_link);
+          nHeaders++;
+          const a = pickLink(n);
           const cat = n.querySelector(sel.league_cat);
           const nm = n.querySelector(sel.league_name);
-          league = {
-            url: a ? a.getAttribute('href') : null,
-            name: ((cat ? cat.textContent : '') + ' ' + (nm ? nm.textContent : '')).trim()
-          };
+          let name = ((cat ? cat.textContent : '') + ' ' + (nm ? nm.textContent : '')).trim();
+          if (!name) name = (a ? a.textContent : n.textContent).trim().slice(0, 60);
+          league = { url: a ? a.getAttribute('href') : null, name: name };
+          if (!league.url) { nNoLink++; if (noLinkNames.length < 15) noLinkNames.push(name); }
         } else if (league) {
           const h = n.querySelector(sel.home), w = n.querySelector(sel.away),
                 t = n.querySelector(sel.time);
@@ -142,10 +153,14 @@ def get_day_matches(page, days_ahead):
           }
         }
       });
-      return out;
+      return { matches: out, headers: nHeaders, nolink: nNoLink, nolink_names: noLinkNames };
     }
     """
-    return page.evaluate(js, SEL)
+    res = page.evaluate(js, SEL)
+    print(f"[diaq] liqa basliqlari: {res['headers']}, linki tapilmayan: {res['nolink']}, oyun: {len(res['matches'])}")
+    if res["nolink_names"]:
+        print("[diaq] linki tapilmayan liqalar:", res["nolink_names"])
+    return res["matches"]
 
 
 def get_standings(page, league_url):
@@ -191,6 +206,11 @@ def get_fixtures(page, league_url):
 
 
 # ------------------------------------------------------------------
+def date_part(t: str) -> str:
+    m = re.search(r"\d{1,2}\.\d{1,2}\.", t or "")
+    return m.group(0) if m else ""
+
+
 def analyse(day_matches, standings, fixtures, target_date, top_n, next_n, min_hits=1, allow_gap=False):
     """Her sabahki oyun ucun her iki komandanin sonraki next_n oyununa baxir."""
     tdm = (target_date.month, target_date.day)
@@ -221,6 +241,8 @@ def analyse(day_matches, standings, fixtures, target_date, top_n, next_n, min_hi
             tops = []
             ranks = set()
             seq = []
+            detal = [{"opp": o, "rank": standings.get(norm(o)), "ha": h2, "date": date_part(w2)}
+                     for w2, h2, o in nxt]
             for when, ha, opp in nxt:
                 rank = standings.get(norm(opp))
                 if rank and rank <= top_n:
@@ -247,6 +269,7 @@ def analyse(day_matches, standings, fixtures, target_date, top_n, next_n, min_hi
                     "say": count,
                     "novbeti_oyunlarin_yeri": ",".join(seq),
                     "novbeti_top_reqib": " | ".join(tops),
+                    "detal": json.dumps(detal, ensure_ascii=False),
                 })
     return hits
 
@@ -281,10 +304,13 @@ def main():
         print(f"{target:%d.%m.%Y}: {len(matches)} oyun tapildi")
 
         leagues = {}
+        dropped = 0
         for m in matches:
             if m["league_url"]:
                 leagues.setdefault(m["league_url"], []).append(m)
-        print(f"{len(leagues)} liqa")
+            else:
+                dropped += 1
+        print(f"{len(leagues)} liqa (linki olmadigi ucun atilan oyun: {dropped})")
 
         for i, (lurl, ms) in enumerate(leagues.items(), 1):
             name = ms[0]["league"]
@@ -312,7 +338,7 @@ def main():
         w = csv.DictWriter(
             f,
             fieldnames=["uygunluq", "liqa", "vaxt", "oyun", "komanda", "komandanin_yeri",
-                        "novbeti_oyunlarin_yeri", "novbeti_top_reqib"],
+                        "novbeti_oyunlarin_yeri", "novbeti_top_reqib", "detal"],
             extrasaction="ignore",
         )
         w.writeheader()
