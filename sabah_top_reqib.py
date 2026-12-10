@@ -249,32 +249,17 @@ def date_part(t: str) -> str:
 
 def analyse(day_matches, standings, fixtures, target_date, top_n, next_n, min_hits=1, allow_gap=False):
     """Her sabahki oyun ucun her iki komandanin sonraki next_n oyununa baxir."""
-    def is_after(dm):
-        # ili tap: tarix bugunden evveldirse, gelecek ile aiddir
-        try:
-            d = datetime(target_date.year, dm[0], dm[1]).date()
-        except ValueError:
-            return True
-        if d < target_date.date():
-            return True
-        return d > target_date.date()
+    tdm = (target_date.month, target_date.day)
 
-    # Siyahi xronoloji sirayadadir. Evvelindeki bugunku (ve evvelki) tarixli oyunlari at;
-    # qalan HER SEY (tarixsiz olanlar da) novbeti oyunlardir.
-    start = 0
-    while start < len(fixtures):
-        dm = parse_dm(fixtures[start]["time"])
-        if dm is not None and not is_after(dm):
-            start += 1
-        else:
-            break
-    rest = fixtures[start:]
-
-    def upcoming(team, cur):
+    def upcoming(team):
         res = []
-        for f in rest:
-            # bugunku oyunun ozunu say(ma)
-            if norm(f["home"]) == norm(cur["home"]) and norm(f["away"]) == norm(cur["away"]):
+        for f in fixtures:
+            dm = parse_dm(f["time"])
+            if dm is None:
+                continue
+            # tarix hedef gunden sonra olmalidir (ilin sonu kecidini nezere al)
+            after = dm > tdm or (tdm[0] >= 11 and dm[0] <= 2)
+            if not after:
                 continue
             if norm(f["home"]) == team:
                 res.append((f["time"], "ev", f["away"]))
@@ -288,11 +273,11 @@ def analyse(day_matches, standings, fixtures, target_date, top_n, next_n, min_hi
     for m in day_matches:
         for side in ("home", "away"):
             team = m[side]
-            nxt = upcoming(norm(team), m)
+            nxt = upcoming(norm(team))
             tops = []
             ranks = set()
             seq = []
-            detal = [{"opp": o, "rank": standings.get(norm(o)), "ha": h2, "date": date_part(w2) or "?"}
+            detal = [{"opp": o, "rank": standings.get(norm(o)), "ha": h2, "date": date_part(w2)}
                      for w2, h2, o in nxt]
             for when, ha, opp in nxt:
                 rank = standings.get(norm(opp))
